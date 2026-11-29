@@ -9,7 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./styles/theatre.css?v=16">
   <link rel="stylesheet" href="./styles/motion.css?v=15">
-  <link rel="stylesheet" href="./styles/tarot.css">
+  <link rel="stylesheet" href="./styles/cinema-entry.css?v=4">
+  <link rel="stylesheet" href="./styles/tarot.css?v=room-1.4" data-raven-tarot-style>
   <link rel="stylesheet" href="./styles/reader.css?v=16">
 </head>
 <body>
@@ -31,6 +32,7 @@
           <!-- V14: local material and silhouette repairs; original muted matte stays untouched. -->
           <image id="scene-v14-repairs" href="./assets/art/paper-theatre-local-repairs-v14.png" width="1672" height="941" preserveAspectRatio="none"/>
           <image id="scene-v14-pear" href="./assets/art/paper-pear-v14.png" x="300" y="705" width="245" height="180" preserveAspectRatio="none"/>
+          <image id="scene-fruits-v14" href="./assets/art/basket-fruits-v1_4.png" width="1672" height="941" preserveAspectRatio="none"/>
           <!-- V15: original stair geometry, with only the marked surplus left stone edge removed. -->
           <image id="scene-v15-stair-trim" href="./assets/art/paper-theatre-stair-trim-v15.png" width="1672" height="941" preserveAspectRatio="none"/>
           <filter id="repair-stair-trim-edge-v15" filterUnits="userSpaceOnUse" x="965" y="531" width="215" height="274"><feGaussianBlur stdDeviation="2.5"/></filter>
@@ -154,7 +156,7 @@
           <clipPath id="clip-transplant-theatre-wall" clipPathUnits="userSpaceOnUse"><path d="M408 414 Q419 423 431 417 Q444 423 456 415 Q467 422 479 417 Q491 423 503 416 Q515 422 528 417 Q540 423 552 416 Q564 423 577 416 Q589 422 600 416 Q610 423 618 414 L619 648 Q616 653 609 653 H415 Q408 653 407 649 Z"/></clipPath>
           <clipPath id="clip-transplant-canopy" clipPathUnits="userSpaceOnUse"><path d="M404 391 Q446 361 486 353 Q507 348 530 354 Q575 366 619 392 L619 414 Q610 423 600 416 Q589 422 577 416 Q564 423 552 416 Q540 423 528 417 Q515 422 503 416 Q491 423 479 417 Q467 422 456 415 Q444 423 431 417 Q419 423 408 414 L404 414 Z"/></clipPath>
           <clipPath id="clip-transplant-book" clipPathUnits="userSpaceOnUse"><path d="M1268 485 L1388 500 L1385 518 L1393 538 L1331 657 Q1329 660 1325 659 L1185 644 Q1167 632 1178 607 L1268 485 Z"/></clipPath>
-          <clipPath id="clip-transplant-yellow-pear" clipPathUnits="userSpaceOnUse"><path d="M245 522 Q248 519 250 524 L251 541 C270 540 278 555 280 569 C282 583 299 592 300 606 C300 623 283 643 265 650 C247 661 222 657 207 645 C189 631 190 614 197 597 C204 584 216 579 218 563 C222 550 234 542 245 541 Z"/></clipPath>
+          <clipPath id="clip-transplant-yellow-pear" clipPathUnits="userSpaceOnUse"><path d="M242 519 Q251 516 265 516 L267 526 Q255 526 254 541 C270 540 278 555 280 569 C282 583 299 592 300 606 C300 623 283 643 265 650 C247 661 222 657 207 645 C189 631 190 614 197 597 C204 584 216 579 218 563 C222 550 234 542 245 541 Z"/></clipPath>
           <clipPath id="clip-transplant-left-fruit" clipPathUnits="userSpaceOnUse"><path d="M181 592 Q184 589 187 592 L184 604 L181 613 C191 600 201 599 210 606 C220 615 225 631 220 646 C218 655 208 661 197 663 L175 663 C159 662 139 658 134 650 C128 638 134 620 144 611 C156 602 170 598 181 603 L182 597 Z"/></clipPath>
           <clipPath id="clip-transplant-right-pear" clipPathUnits="userSpaceOnUse"><path d="M324 586 Q329 584 328 589 C326 594 322 601 319 606 C330 606 337 615 339 630 L342 647 C326 651 286 659 254 661 C253 649 260 633 272 622 C284 614 287 602 301 599 Q310 599 317 603 Z"/></clipPath>
           <clipPath id="clip-transplant-ground-pear" clipPathUnits="userSpaceOnUse"><path d="M428 720 Q432 720 430 724 Q420 737 419 750 C429 746 438 753 442 766 C445 775 458 780 468 794 C478 808 480 824 470 837 C457 853 433 857 416 854 C396 852 379 843 376 828 C372 811 380 795 389 782 C394 770 397 753 410 749 Q413 730 424 722 Z"/></clipPath>
@@ -165,8 +167,9 @@
           <filter id="repair-edge-old-ground-pear" filterUnits="userSpaceOnUse" x="362" y="713" width="128" height="144"><feGaussianBlur stdDeviation="1.3"/></filter>
           <filter id="repair-edge-old-ground-pear-bottom-twig" filterUnits="userSpaceOnUse" x="462" y="814" width="40" height="34"><feGaussianBlur stdDeviation="1.0"/></filter>
           <filter id="repair-edge-old-flower-box-complete" filterUnits="userSpaceOnUse" x="493" y="625" width="336" height="228"><feGaussianBlur stdDeviation="2.8"/></filter>
-          <filter id="repair-edge-old-book" filterUnits="userSpaceOnUse" x="1159" y="471" width="249" height="199"><feGaussianBlur stdDeviation="1.7"/></filter>
-          <filter id="repair-edge-old-bookmark" filterUnits="userSpaceOnUse" x="1176" y="609" width="73" height="83"><feGaussianBlur stdDeviation="1.3"/></filter>
+          <!-- V17: retain the original illustrated book; only tighten the old-object cleanup edge. -->
+          <filter id="repair-edge-old-book" filterUnits="userSpaceOnUse" x="1159" y="471" width="249" height="199"><feGaussianBlur stdDeviation=".25"/></filter>
+          <filter id="repair-edge-old-bookmark" filterUnits="userSpaceOnUse" x="1176" y="609" width="73" height="83"><feGaussianBlur stdDeviation=".3"/></filter>
           <filter id="repair-edge-old-ground-petal" filterUnits="userSpaceOnUse" x="990" y="768" width="143" height="70"><feGaussianBlur stdDeviation="1.8"/></filter>
           <filter id="repair-box-shadow-edge" filterUnits="userSpaceOnUse" x="463" y="729" width="381" height="139"><feGaussianBlur stdDeviation="4.5"/></filter>
           <filter id="repair-micro-edge" filterUnits="userSpaceOnUse" x="376" y="712" width="128" height="138"><feGaussianBlur stdDeviation="1.2"/></filter>
@@ -188,11 +191,11 @@
             <path d="M387 728 Q390 722 396 725 L407 746 C419 741 428 750 434 762 C441 768 455 773 462 786 C468 797 467 805 475 814 C482 823 475 834 465 839 C456 844 449 840 439 842 C421 849 401 842 390 835 C374 826 373 811 377 794 C382 782 380 770 385 758 Q391 749 399 747 Z" fill="white" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-ground-pear)"/>
             <path d="M473 825 Q480 827 489 831 Q492 833 490 836 Q488 838 485 836 L473 832 Z" fill="white" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-ground-pear-bottom-twig)"/>
             <path d="M510 679 L697 641 L812 679 L812 714 L810 796 L642 836 L512 798 L511 718 Z" fill="white" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-flower-box-complete)"/>
-            <path d="M1258 484 L1382 496 L1379 516 L1394 532 L1327 655 L1193 641 Q1174 639 1173 622 Q1173 611 1181 603 Z" fill="white" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-book)"/>
-            <path d="M1207 622 L1235 626 C1228 636 1228 653 1222 663 L1218 678 L1208 663 L1190 673 C1197 662 1201 650 1203 636 Z" fill="white" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-bookmark)"/>
+            <path d="M1258 484 L1382 496 L1379 516 L1394 532 L1327 655 L1193 641 Q1174 639 1173 622 Q1173 611 1181 603 Z" fill="white" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-book)"/>
+            <path d="M1207 622 L1235 626 C1228 636 1228 653 1222 663 L1218 678 L1208 663 L1190 673 C1197 662 1201 650 1203 636 Z" fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-bookmark)"/>
             <path d="M1005 796 Q1013 785 1022 791 C1034 799 1042 810 1054 804 C1066 798 1071 785 1087 782 Q1103 778 1112 786 L1119 785 Q1108 792 1105 801 C1099 815 1080 823 1063 823 C1043 822 1031 816 1023 807 Z" fill="white" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#repair-edge-old-ground-petal)"/>
           </mask>
-          <filter id="small-object-contact-shadow" x="-25%" y="-100%" width="150%" height="300%"><feGaussianBlur stdDeviation="2.5"/></filter>
+          <filter id="small-object-contact-shadow" x="-25%" y="-100%" width="150%" height="300%"><feGaussianBlur stdDeviation=".65"/></filter>
           <symbol id="paper-card-back" viewBox="0 0 161 320">
             <image href="./assets/art/tarot-back.png" width="161" height="320" preserveAspectRatio="xMidYMid slice"/>
           </symbol>
@@ -220,14 +223,48 @@
           <use href="#scene-local-repairs-v12" mask="url(#mask-leaf-underpaint-v12)"/>
         </g>
         <g class="scene-transplanted-props">
-          <use href="#scene-props" clip-path="url(#clip-transplant-theatre-wall)"/>
+          <!-- CINEMA V2: the original curtains move in front of a fixed, recessed ticket window. -->
+          <g class="scene-home-cinema" clip-path="url(#clip-transplant-theatre-wall)">
+            <defs>
+              <linearGradient id="cinema-niche-left"><stop stop-color="#554553"/><stop offset="1" stop-color="#302b38"/></linearGradient>
+              <linearGradient id="cinema-niche-right"><stop stop-color="#352e3b"/><stop offset="1" stop-color="#70616a"/></linearGradient>
+              <linearGradient id="cinema-niche-floor" x2="0" y2="1"><stop stop-color="#51434d"/><stop offset="1" stop-color="#a08b8a"/></linearGradient>
+              <linearGradient id="cinema-niche-shade" x2="0" y2="1"><stop stop-color="#2e2636" stop-opacity=".27"/><stop offset=".4" stop-color="#342d3e" stop-opacity=".07"/><stop offset="1" stop-color="#342d3e" stop-opacity=".03"/></linearGradient>
+            </defs>
+            <path d="M407 413H620V654H407Z" fill="#443947"/>
+            <path d="M407 413 426 433V630L407 654Z" fill="url(#cinema-niche-left)"/>
+            <path d="M620 413 601 433V630L620 654Z" fill="url(#cinema-niche-right)"/>
+            <path d="M407 413H620L601 433H426Z" fill="#39303e"/>
+            <path d="M407 654 426 630H601L620 654Z" fill="url(#cinema-niche-floor)"/>
+            <path d="M411 647H615M416 640H609" fill="none" stroke="#c8b3a5" stroke-opacity=".17" stroke-width=".7"/>
+            <svg class="scene-home-window" x="426" y="433" width="175" height="198.32" viewBox="0 0 1178 1335" preserveAspectRatio="xMidYMid meet">
+              <image href="./cinema-room/assets/home-window-v1.png" width="1178" height="1335"/>
+              <g class="home-cinema-lettering" text-anchor="middle">
+                <path d="M332 147H846V222H332Z" fill="#c3a6a0" stroke="#70535b" stroke-width="2"/>
+                <path d="M345 157H833V212H345Z" fill="none" stroke="#71555c" stroke-opacity=".62" stroke-width="1.5"/>
+                <text x="589" y="197" font-size="43" letter-spacing="4" fill="#523c48">NOW PLAYING</text>
+              </g>
+              <g class="scene-home-ticket home-cinema-lettering" text-anchor="middle" fill="#80535c" opacity=".88">
+                <text x="589" y="981" font-size="17" letter-spacing="3">THE RAVEN</text>
+                <path d="M516 998H663V1110H516Z M521 1003H658V1105H521Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <text x="589" y="1024" font-size="13" letter-spacing="2">CINEMA TICKET</text>
+                <text x="589" y="1051" font-size="23" letter-spacing="2">ADMIT ONE</text>
+                <path d="M509 1065H671" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <text x="589" y="1085" font-size="13" letter-spacing="1.5">No. 0001</text>
+                <text x="589" y="1101" font-size="10" letter-spacing="2">KEEP THIS STUB</text>
+              </g>
+              <rect width="1178" height="1335" fill="url(#cinema-niche-shade)" pointer-events="none"/>
+            </svg>
+            <path d="M426 433H601V631.32H426Z" fill="none" stroke="#2c2534" stroke-opacity=".42" stroke-width="1.5"/>
+          </g>
           <use href="#scene-v14-repairs" clip-path="url(#clip-transplant-canopy)"/>
           <!-- Keep the original wicker, handle, cloth and every hole between them. -->
-          <use href="#scene-props" clip-path="url(#clip-transplant-yellow-pear)"/>
-          <use href="#scene-props" clip-path="url(#clip-transplant-left-fruit)"/>
-          <use href="#scene-props" clip-path="url(#clip-transplant-right-pear)"/>
-          <use href="#scene-props" mask="url(#mask-fixed-fruit-stems)"/>
+          <use href="#scene-fruits-v14" clip-path="url(#clip-transplant-yellow-pear)"/>
+          <use href="#scene-fruits-v14" clip-path="url(#clip-transplant-left-fruit)"/>
+          <use href="#scene-fruits-v14" clip-path="url(#clip-transplant-right-pear)"/>
+          <use href="#scene-fruits-v14" mask="url(#mask-fixed-fruit-stems)"/>
           <path d="M1178 639 L1330 654 L1341 649 L1334 664 L1187 650 Z" fill="#483c45" opacity=".20" filter="url(#small-object-contact-shadow)"/>
+          <!-- Preserve the original moth book pixels and its separate animated bookmark. -->
           <use href="#scene-props" clip-path="url(#clip-transplant-book)"/>
         </g>
         <!-- Restore the second painted honey light through the real old window apertures. -->
@@ -271,7 +308,7 @@
           <!-- Original pigeon identity and corrected envelope were painted together, held directly at the beak. -->
           <g filter="url(#bird-paper-shadow-v11)"><use href="#scene-v11-revisions" mask="url(#mask-bird-v11)"/></g>
         </g>
-        <!-- Both paper panels are closed at rest and slide laterally behind the wooden frame. -->
+        <!-- Original paper curtains close fully, then slide apart on hover or keyboard focus. -->
         <g clip-path="url(#clip-curtain-aperture)">
           <g class="scene-curtain-left"><svg x="405" y="399" width="109" height="255" viewBox="99 79 496 1165" preserveAspectRatio="xMidYMid meet" overflow="visible"><use href="#curtain-pair" clip-path="url(#clip-curtain-left-edge)"/></svg></g>
           <g class="scene-curtain-right"><svg x="514" y="399" width="109" height="255" viewBox="595 79 496 1165" preserveAspectRatio="xMidYMid meet" overflow="visible"><use href="#curtain-pair" clip-path="url(#clip-curtain-right-edge)"/></svg></g>
@@ -281,7 +318,7 @@
           <path d="M408 414 Q419 423 431 417 Q444 423 456 415 Q467 422 479 417 Q491 423 503 416 Q515 422 528 417 Q540 423 552 416 Q564 423 577 416 Q589 422 600 416 Q610 423 618 414 L618 350 H408 Z" fill="#000" filter="url(#canopy-shadow)"/>
         </g>
         <!-- Complete pear first, then the same painted wicker rim. No gap and no rectangular shadow. -->
-        <g class="scene-pear"><svg x="155" y="562" width="96" height="140" viewBox="92 310 324 472" preserveAspectRatio="xMidYMid meet" overflow="visible"><use href="#paper-props" clip-path="url(#clip-pear-edge)"/></svg></g>
+        <g class="scene-pear"><svg x="160" y="562" width="87" height="140" viewBox="420 10 600 1060" preserveAspectRatio="none" overflow="visible"><image href="./assets/art/basket-green-pear-v1_4.png" width="1462" height="1076"/></svg></g>
         <use href="#scene-matte" clip-path="url(#clip-basket-front)"/>
         <!-- The complete box shares one scale around its floor anchor, including the lid, cards and contact shadow. -->
         <g id="scene-tarot-box" transform="matrix(0.75 0 0 0.75 173 214)">
@@ -336,7 +373,8 @@
     </button>
     <div id="tool-content" class="tool-content"></div>
   </dialog>
+  <script src="./js/cinema-entry.js?v=2"></script>
   <script src="./js/reader-entry.js?v=1"></script>
-  <script type="module" src="./js/app.js?v=17"></script>
+  <script type="module" src="./js/app.js?v=21"></script>
 </body>
 </html>

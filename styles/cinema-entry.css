@@ -1,0 +1,24 @@
+/* Cinema v2: only the original curtains move on the homepage. */
+.stage-frame .scene-curtain-left,
+.stage-frame .scene-curtain-right { transform: translateX(0); }
+.stage-frame[data-active="movie"] .scene-curtain-left { transform: translateX(-96px); }
+.stage-frame[data-active="movie"] .scene-curtain-right { transform: translateX(96px); }
+
+/* Back wall, sign and printed ticket form one stationary still life. */
+.scene-home-cinema { pointer-events: none; }
+.stage-frame .scene-home-ticket,
+.stage-frame[data-active="movie"] .scene-home-ticket {
+  transform: none;
+  transition: none;
+  animation: none;
+  pointer-events: none;
+}
+.home-cinema-lettering {
+  font-family: HuiwenMincho, 'Songti SC', 'Noto Serif CJK SC', serif;
+  font-weight: 400;
+  color: #80535c;
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage-frame .scene-curtain-left,
+  .stage-frame .scene-curtain-right { transition: none; }
+}

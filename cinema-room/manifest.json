@@ -1,0 +1,25 @@
+{
+  "version": "cinema-v1",
+  "date": "2026-11-28",
+  "existing_file_changes": [
+    "index.html"
+  ],
+  "data_source": "existing data/movies.csv, data/movies.json fallback",
+  "files": {
+    "cinema-room/assets/generation-notes.json": "374e4381760a90ac2f1ab22caa939e4215db47abac88a18488eb4d83903cd455",
+    "cinema-room/assets/home-window-clean-v1.png": "1bcd7d1233cbc620b453db58b6075d7e9539e773e6ba9768f3eee340c7529577",
+    "cinema-room/assets/home-window-v1.png": "15cf320c13d236dd58d5724ab2c97e7a636e102f514c67ab39ecde009eeedc6b",
+    "cinema-room/assets/ticket-window-desktop-clean.png": "59c9bba275aea38ec0b951df1c56192628814190b6060eb3d4ff6fb5b801871e",
+    "cinema-room/assets/ticket-window-desktop.png": "7d4897f2858b4524ef066b0562fea4e73512592863a28c67b2a751304e04b149",
+    "cinema-room/assets/ticket-window-mobile-clean.png": "bbdcf3542013be2ccd1f86846b8d7b1207d05db026d92eb26215f66b415b2b1d",
+    "cinema-room/assets/ticket-window-mobile.png": "0f4225e11b62f94ce46cff6f5fa9cba830c6c01d1342b7daff462d846d72ad90",
+    "cinema-room/cinema.css": "6546364678279d4303f9e20e26be21b329baeef58e92f6e640029e6b08518496",
+    "cinema-room/cinema.js": "536d894e9141127397ca1c210478014cf03c26dea2eb6b253344c5b4cbc8396d",
+    "cinema-room/index.html": "295969670c45b21074cbbc6fdb36a8a5afd5b32eb506747e033984da8437aadc",
+    "cinema-room/movies.js": "1a92a2b6bbaf3dcc92290793d963a71435bef7e7d220a90daa79eb6da8498837",
+    "cinema-room/test/movies.test.mjs": "daf374baec1c6f7198306feb82eba06caed2789b2424fc646e38bcba2a6d1732",
+    "index.html": "df931bd1aeb4c455efaf7ca53332f3175c53f9fa5f690ee1d61f59e125e9c86a",
+    "js/cinema-entry.js": "4f946ea6bad4e6309e891b1b9fbeb12425189fd5513fe347240873d591a55afa",
+    "styles/cinema-entry.css": "9b29a4b4748e07ce06301f6f4ab5c0658ab68902d26d2c98d8122429c13c9735"
+  }
+}

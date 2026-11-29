@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#9b6975">
+  <title>NOW PLAYING · THE RAVEN</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./cinema.css?v=7">
+  <link rel="preload" as="image" href="./assets/return-paper-foreground-v1_4.png">
+  <link rel="preload" as="image" href="./assets/return-paper-inner-v1_4.png">
+</head>
+<body>
+  <main class="cinema" aria-label="电影院">
+    <section class="cinema-stage" aria-label="电影票窗" aria-busy="true">
+      <picture class="scene-picture" aria-hidden="true">
+        <source media="(max-aspect-ratio: 4/5)" srcset="./assets/ticket-window-mobile-v2-closed.png">
+        <img class="scene-art" src="./assets/ticket-window-desktop-v2-closed.png" alt="" fetchpriority="high" draggable="false">
+      </picture>
+
+      <!-- The cabinet arch contains layered paper curtains. Its fixed canopy
+           and paper side pieces stay in front of the moving inner curtain.
+           Printed ink travels with the existing ticket paper. -->
+      <div class="painted-motion" aria-hidden="true"></div>
+
+      <div class="movie-poster" aria-label="电影海报" role="img">
+        <div class="poster-mount"></div>
+      </div>
+      <div class="movie-info">
+        <p class="now-playing">NOW PLAYING</p>
+        <div class="title-space"><h1 class="movie-title"></h1></div>
+        <p class="movie-score" hidden><span class="score-value"></span><span class="score-label">METASCORE</span></p>
+      </div>
+
+      <button class="ticket-control" type="button" aria-label="拉出票卷，抽一部电影"></button>
+      <a class="home-control" href="../index.html?from=cinema" aria-label="拉开小剧场帷幕，返回纸剧场主页"></a>
+      <p class="sr-only cinema-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </section>
+  </main>
+  <script type="module" src="./cinema.js?v=7"></script>
+</body>
+</html>

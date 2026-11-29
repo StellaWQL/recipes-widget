@@ -1,0 +1,187 @@
+@font-face {
+  font-family: Huiwen;
+  src: url('../assets/fonts/huiwen-mincho.woff2?v=2') format('woff2');
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --ink: #704753;
+  --ink-soft: #8b6066;
+  --cinema-type: Huiwen, 'Songti SC', 'Noto Serif CJK SC', serif;
+  --paper-ease: cubic-bezier(.21,.68,.27,1);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: #9b6975;
+  color: var(--ink);
+  font-family: var(--cinema-type);
+  font-synthesis: none;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: -30px;
+  background: url('./assets/ticket-window-desktop-v2-closed.png') center / cover;
+  filter: blur(24px);
+  opacity: .65;
+  pointer-events: none;
+}
+.cinema { position: relative; min-height: 100svh; display: grid; place-items: center; }
+.cinema-stage {
+  position: relative;
+  width: min(100vw, 159.5166svh);
+  aspect-ratio: 1584 / 993;
+  isolation: isolate;
+  container-type: inline-size;
+  overflow: hidden;
+  box-shadow: 0 14px 60px #523a4840;
+  --pull: 0px;
+}
+.scene-picture, .scene-art, .painted-motion { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene-art { object-fit: fill; user-select: none; pointer-events: none; }
+.painted-motion { pointer-events: none; z-index: 1; }
+.painted-motion svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.motion-patch, .ticket-track { position: absolute; }
+.motion-patch { overflow: hidden; }
+.cinema-exit { position: absolute; inset: 0; }
+/* The paper canopy and tied side pieces stay in front of the moving
+   accordion leaves. The original cabinet frame stays above all of them. */
+.cinema-exit-fixed-sides, .cinema-exit-fixed-frame {
+  pointer-events: none;
+}
+.cinema-exit-scene {
+  opacity: 0;
+  transition: opacity 0s linear 460ms;
+}
+.cinema-exit-curtain {
+  transform-box: view-box;
+  transform: scaleX(1);
+  transition: transform 460ms var(--paper-ease);
+}
+.cinema-stage.is-home-open .cinema-exit-scene {
+  opacity: 1;
+  transition-delay: 0s;
+}
+.cinema-stage.is-home-open .cinema-exit-curtain {
+  transform: scaleX(0);
+}
+.cinema-stage.is-home-reset .cinema-exit-scene,
+.cinema-stage.is-home-reset .cinema-exit-curtain {
+  transition: none;
+}
+.roll-print { position: absolute; inset: 0; }
+.ticket-ink {
+  color: #80535d;
+  fill: currentColor;
+  font-family: var(--cinema-type);
+  font-weight: 400;
+  opacity: .88;
+  mix-blend-mode: multiply;
+}
+.roll-print .ticket-ink { opacity: .73; }
+.ticket-track { overflow: hidden; }
+.ticket-paper {
+  position: absolute;
+  inset: 0;
+  transform: translateY(var(--pull));
+  transition: transform 440ms var(--paper-ease);
+  filter: drop-shadow(0 3px 2px #593e3426);
+}
+.cinema-stage.is-ticket-hover:not(.is-pulling):not(.is-drawing) { --pull: 5px; }
+.cinema-stage.is-pulling .ticket-paper { transition: none; }
+.cinema-stage.is-drawing .ticket-paper { animation: ticket-pull 820ms var(--paper-ease) both; }
+@keyframes ticket-pull {
+  0% { transform: translateY(var(--pull)); }
+  42% { transform: translateY(4.4cqw); }
+  66% { transform: translateY(4.1cqw); }
+  100% { transform: translateY(0); }
+}
+.cinema-stage.is-error .ticket-paper { animation: paper-hesitate 600ms ease; }
+@keyframes paper-hesitate {
+  25% { transform: translateY(5px) rotate(-1deg); }
+  60% { transform: translateY(2px) rotate(1deg); }
+}
+.movie-poster {
+  position: absolute;
+  z-index: 2;
+  left: 19.13%; top: 17.9%; width: 17.24%; height: 39.7%;
+  padding: .35cqw;
+  background: #d6ba9b;
+  overflow: hidden;
+  box-shadow: inset 0 0 6px #60443c40, 0 1px 2px #60443c20;
+}
+.poster-mount { width: 100%; height: 100%; background: #e3c9b2; }
+.poster-mount img {
+  display: block; width: 100%; height: 100%; object-fit: contain;
+  opacity: 0; transition: opacity 350ms ease; user-select: none;
+}
+.poster-mount img.is-ready { opacity: 1; }
+.movie-poster.is-loading::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(110deg, transparent 25%, #f7dfc433 50%, transparent 75%);
+  background-size: 240% 100%; animation: paper-light 1.7s ease infinite;
+}
+@keyframes paper-light { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+.movie-info {
+  position: absolute; z-index: 2;
+  left: 43.75%; top: 21.9%; width: 35.2%; height: 32.1%;
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center;
+  font-family: var(--cinema-type);
+  mix-blend-mode: multiply;
+}
+.now-playing {
+  flex: 0 0 auto; margin: 0; padding: .1em 0 .8em;
+  font-family: inherit;
+  font-size: clamp(14px, 1.8cqw, 28px);
+  letter-spacing: .16em;
+  border-bottom: 1px solid #9c6c615e;
+  width: 88%; color: var(--ink-soft);
+}
+.title-space { flex: 1 1 auto; min-height: 0; display: grid; align-items: center; width: 100%; margin: .85cqw 0; }
+.movie-title {
+  font-family: inherit;
+  font-size: clamp(24px, 4.2cqw, 66px);
+  line-height: 1.14; font-weight: 400; margin: 0;
+  max-height: 100%; overflow: auto; overflow-wrap: anywhere;
+  scrollbar-width: none; text-wrap: balance;
+}
+.movie-title::-webkit-scrollbar { display: none; }
+.movie-title.is-long { font-size: clamp(20px, 3.4cqw, 54px); }
+.movie-title.is-very-long { font-size: clamp(18px, 2.7cqw, 43px); }
+.movie-score { flex: 0 0 auto; margin: 0; display: flex; gap: .55em; align-items: baseline; justify-content: center; color: var(--ink); line-height: 1; }
+.movie-score[hidden] { display: none; }
+.score-value { font-family: inherit; font-size: clamp(24px, 3.1cqw, 46px); font-variant-numeric: lining-nums tabular-nums; }
+.score-label { font-family: inherit; font-size: clamp(12px, 1.2cqw, 19px); letter-spacing: .12em; color: var(--ink-soft); }
+.ticket-control, .home-control {
+  position: absolute; z-index: 4; border: 0; border-radius: 2px;
+  appearance: none; padding: 0; margin: 0; background: transparent;
+  font: inherit;
+  color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.ticket-control { left: 41.1%; top: 63%; width: 19.9%; height: 31.9%; cursor: grab; touch-action: none; }
+.ticket-control:active { cursor: grabbing; }
+.home-control { left: 14.773%; top: 71.803%; width: 10.227%; height: 21.349%; border-radius: 50% 50% 2% 2% / 27% 27% 2% 2%; }
+.ticket-control:focus-visible, .home-control:focus-visible { outline: 1px solid #eed0a8; outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-aspect-ratio: 4/5) {
+  body::before { background-image: url('./assets/ticket-window-mobile-v2-closed.png'); }
+  .cinema-stage { width: min(100%, calc(100svh * 941 / 1672)); aspect-ratio: 941 / 1672; }
+  .movie-poster { left: 30.18%; top: 14.35%; width: 39.64%; height: 31.76%; padding: .7cqw; }
+  .movie-info { left: 21%; top: 50.1%; width: 58%; height: 17.5%; }
+  .now-playing { font-size: clamp(13px, 3.3cqw, 19px); line-height: 1.1; padding-bottom: .4em; letter-spacing: .14em; }
+  .title-space { margin: 1cqw 0; }
+  .movie-title { font-size: clamp(20px, 6.9cqw, 35px); line-height: 1.12; }
+  .movie-title.is-long { font-size: clamp(18px, 5.6cqw, 29px); }
+  .movie-title.is-very-long { font-size: clamp(16px, 4.8cqw, 25px); }
+  .score-value { font-size: clamp(20px, 5.8cqw, 30px); }
+  .score-label { font-size: clamp(11px, 2.9cqw, 16px); }
+  .ticket-control { left: 37%; top: 75.3%; width: 29%; height: 22.2%; }
+  .home-control { left: 9.564%; top: 80.263%; width: 18.704%; height: 14.474%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .ticket-paper { transform: none !important; }
+}

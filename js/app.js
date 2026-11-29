@@ -61,7 +61,7 @@ async function openTool(type,trigger=null){
   history.replaceState(null,'',location.pathname+location.search+'#'+type);
   try{
     if(type==='tarot'){
-      const {mountTarot}=await import('./tarot.js');if(run!==generation)return;
+      const {mountTarot}=await import('./tarot.js?v=room-1.4');if(run!==generation)return;
       content.replaceChildren();mounted=mountTarot(content,{onClose:closeTool});
     }else if(type==='reader'){
       const {mountReader}=await import('./reader.js');if(run!==generation)return;

@@ -1,0 +1,121 @@
+{
+  "tool": "built-in image_gen",
+  "source_references": [
+    "exec-67115fc8-1702-4cfe-8b14-8a31416033fe.png",
+    "exec-e6998acd-6a7f-4d11-9a76-7d0bcc3ba61d.png"
+  ],
+  "desktop": {
+    "full": "ticket-window-desktop.png",
+    "clean": "ticket-window-desktop-clean.png",
+    "width": 1584,
+    "height": 993,
+    "bounds_xywh": {
+      "poster_inner": [
+        302,
+        177,
+        274,
+        397
+      ],
+      "text_safe": [
+        695,
+        218,
+        555,
+        317
+      ],
+      "door_leaf": [
+        256,
+        741,
+        119,
+        160
+      ],
+      "door_clean_patch": [
+        253,
+        739,
+        124,
+        164
+      ],
+      "ticket_clean_patch": [
+        655,
+        714,
+        305,
+        221
+      ],
+      "ticket_strip": [
+        666,
+        704,
+        286,
+        216
+      ],
+      "ticket_track": [
+        655,
+        714,
+        305,
+        275
+      ]
+    }
+  },
+  "mobile": {
+    "full": "ticket-window-mobile.png",
+    "clean": "ticket-window-mobile-clean.png",
+    "width": 941,
+    "height": 1672,
+    "bounds_xywh": {
+      "poster_inner": [
+        282,
+        239,
+        378,
+        535
+      ],
+      "text_safe": [
+        218,
+        869,
+        502,
+        231
+      ],
+      "door_leaf": [
+        112,
+        1367,
+        132,
+        186
+      ],
+      "door_clean_patch": [
+        109,
+        1365,
+        138,
+        191
+      ],
+      "ticket_clean_patch": [
+        365,
+        1378,
+        244,
+        242
+      ],
+      "ticket_strip": [
+        378,
+        1368,
+        218,
+        233
+      ],
+      "ticket_track": [
+        365,
+        1378,
+        244,
+        292
+      ]
+    }
+  },
+  "note": "Use the full scene as the base. Only localized clean patches sit under the movable door and paper, with clipped crops from the same original scene over them. Do not replace the whole image on hover. Door crops require overflow:hidden. Poster uses object-fit:contain to preserve each original film poster ratio. Final bounds and interaction were checked in the browser at desktop, 390x844 and 320x568.",
+  "prompts": {
+    "production": "Use case: ui-mockup / production illustration asset.\nInput images are stylistic/compositional references, especially the RIGHT panel of each reference. Transform that right-panel wooden shutter cinema booth into ONE complete full-bleed wide landscape background, approximately 16:10. This is a single webpage backdrop, NOT a comparison board and NOT two panels.\nKeep the elegant miniature paper theatre character: muted old rose and lilac-painted wooden shutters, soft sage inner wall, handmade matte textured paper, hand drawn botanical patterned fabric, gentle precise cast shadows. Flat layered cut-paper illustration, restrained saturation, not photorealistic, not glossy 3D.\nComposition: broad open wooden louver shutters at far left and far right, scalloped botanical old-rose canopy across top. Inside the large central window, a straight-on vertical portrait frame on the LEFT displays delicate cream dogwood flowers with sage leaves on pale old paper. The frame's INNER artwork should be exactly 2:3 portrait and rectangular, with no perspective tilt, usable for placing real movie posters over it later. This framed picture is substantial, occupying about 25% of full canvas width and 52% of full canvas height, roughly x=16%-41%, y=17%-69%. To its RIGHT is a large entirely BLANK pale cream card with delicate vintage shaped corners, straight-on and with generous clear inner space. Card roughly x=46%-84%, y=20%-66%. NO writing on card. Inner card must have nearly uniform pale paper, very subtle texture only. Poster and card lie on same plane and have refined small cast shadows.\nA wooden counter/sill spans near y=72%, below the picture and card. Below it the old rose wood planks continue to the bottom.\nOn the lower LEFT at roughly x=19%, y=85%, a little toy-size hinged wooden door is inset into the lower planks. It is a simple elegant old-rose paper cutout rectangle with a small muted brass round handle; its door leaf is slightly ajar and reveals a thin dark interior. Draw it with clear straight edges so it can later hinge a few degrees. No label, no plaque, no arrows, no tiny artwork inside. It should appear as part of this same hand-cut paper set.\nAt lower CENTER, a rose wooden ticket-roll holder with an aged cream paper spool and a long hanging BLANK ticket strip. The ticket strip is broad enough to grasp visually, with perforated round holes on the two sides and delicate scallop edge below. It extends from about y=76% to y=96%, centered x=53%. No writing, no numbers, no pictogram on the ticket. Holder/shadow and strip are all part of the same lighting. Keep enough calm space around it for slight paper pulling motion. Full ticket roll must be visible.\nLower RIGHT is EMPTY old rose wood panel, balanced quiet negative space. Absolutely no ticket pocket, heart, save area, coins, popcorn, masks or unnecessary props. No additional artwork frames.\nCRITICAL: Absolutely NO readable text, letters, numbers, captions, or watermarks ANYWHERE. No NOW PLAYING yet; all typography will be added by code. No labels outside the scene. No split screen. All elements painted together as ONE coherent paper-theatre illustration. Match the reference's antique handmade softness, but slightly less warm orange, more muted rose and soft lilac. Clear useful shapes, highly detailed paper grain.",
+    "closed_door": "Focused edit: change only the lower-left ajar door into a fully closed straight rectangular front-facing leaf with hinge left and knob right; preserve scene, artwork, texture, scale and positions.",
+    "desktopClean": "Use case: precise-object-edit / clean plate for animation. Input is the exact original source scene. Modify ONLY TWO SMALL AREAS. 1) The closed tiny rectangular door LEAF in the bottom LEFT at x256–375,y741–901: remove just that flat rectangular leaf, revealing a very dark muted plum wooden recess. Preserve the outer door frame, hinges, location, size and lighting. 2) The blank hanging vertical paper ticket that falls below the centre cylinder, roughly x667–950,y706–920: erase only this hanging paper from below the fixed roller cylinder, and restore continuous old-rose VERTICAL WOOD PLANKS behind it with matching wood paper texture, no shadow of the removed paper. Keep the roll's cream cylinder and wooden supporting bracket exactly unchanged, including silhouette. This is an animation background plate, not a new design. All remaining details, dimensions, pixels and framing must match the input as closely as possible: exact floral poster, blank info card, shutters, canopy, sage wall, counter, wood texture. DO NOT change the movie poster or the blank card, DO NOT redesign anything. No writing anywhere. The result must look like this exact scene with only the movable door leaf and hanging ticket absent. Preserve the window's appearance and geometry.",
+    "mobile": "Use case: ui-mockup / production mobile website illustration. Input reference defines the exact appearance. Create a single full-bleed 9:16 PORTRAIT composition of this same miniature wooden cinema ticket window. Same handmade matte cut-paper materials, muted old rose and lilac rose painted wood, subtle sage wall, scalloped botanical canopy, gentle soft shadows. Same illustrative quality, no shiny 3D. Adapt composition coherently for a PHONE screen; NOT a shrunken landscape image. Open narrow louvered shutters along left and right outer edges, top canopy. Upper centre contains ONE straight portrait frame of the same pale dogwood flower art. Inner framed area is exactly 2:3 ratio and not tilted, approximately x29%-71%, y13%-50%. Below picture, ONE generously blank pale cream shaped-corner information card, x17%-83%, y53%-73%. No letters on card. Near y77% a subtle wooden sill; rose vertical plank lower cabinet underneath. Bottom CENTRE a physical rose wooden ticket-roll holder with an aged cream cylinder and a short vertical BLANK perforated ticket strip, centred x55%, spanning y78%-96%. Strip should be clean and straight for pull animation. Bottom LEFT a small fully CLOSED rectangular paper wooden hinged door at x11%-25%, y83%-95%, knob at right and hinge at left, same coherent matte illustration. Door is part of cabinet, quiet dark seam around its frame. Keep enough calm space between door and paper roll. No pocket, no hearts, no other props. All elements drawn in this single coherent scene, balanced uncluttered mobile composition. Absolutely no writing, letters, symbols, numbers, arrows, logos, UI, captions, borders or comparison panels anywhere. No film poster yet, only botanical flowers. Fine paper grain and muted rose tonal harmony, not orange or vivid.",
+    "mobile_clean": "Use case: precise-object-edit / clean plate for animation. Input image is the exact 941x1672 PORTRAIT source scene. Modify ONLY TWO small local regions. (1) Closed tiny rectangular door LEAF at bottom-left x112–244,y1367–1553: remove only that rectangular leaf to reveal a very dark muted plum wood recess. Keep original little door FRAME, hinges and exact proportions/location. (2) Hanging blank paper ticket below the centre roller cylinder, x378–595,y1368–1602: erase only the hanging paper below the cylinder, restoring old-rose VERTICAL wood planks behind it, with matching hand-painted paper grain and no residual shadow from paper. Preserve the fixed upper cream roller cylinder, the rose wooden roll holder and complete horizontal bracket, with no change. All the rest must stay precisely unchanged in composition, colour, edges and scale: flower portrait, cream blank card, shutters, floral canopy, sage wall, counter. Do not redesign any area. No text or symbol. This is a clean-plate derivative of the exact same scene, not a different image or new composition. Preserve original 9:16 portrait aspect ratio and all layout coordinates. Door opening is dark, original outer frame remains intact."
+  },
+  "home": {
+    "full": "home-window-v1.png",
+    "clean": "home-window-clean-v1.png",
+    "width": 1178,
+    "height": 1335
+  }
+}

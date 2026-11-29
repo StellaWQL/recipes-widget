@@ -1,3 +1,6 @@
 /8080/
 /http.server/
 /tags
+
+# Local patch-installer backups (never publish)
+.raven-backups/
