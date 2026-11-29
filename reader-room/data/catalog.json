@@ -99,30 +99,6 @@
       "shortTitle": "蛇结"
     },
     {
-      "key": "epub:忏悔录.epub",
-      "filename": "忏悔录.epub",
-      "title": "忏悔录",
-      "author": "奥古斯丁",
-      "url": "https://raw.githubusercontent.com/StellaWQL/recipes-widget/practice/data/books/忏悔录.epub",
-      "coverUrl": "../assets/covers/09.jpg",
-      "coverWidth": 1279,
-      "coverHeight": 1863,
-      "language": "zh-CN",
-      "shortTitle": "忏悔录"
-    },
-    {
-      "key": "epub:论三位一体.epub",
-      "filename": "论三位一体.epub",
-      "title": "论三位一体",
-      "author": "奥古斯丁",
-      "url": "https://raw.githubusercontent.com/StellaWQL/recipes-widget/practice/data/books/论三位一体.epub",
-      "coverUrl": "../assets/covers/10.jpeg",
-      "coverWidth": 435,
-      "coverHeight": 500,
-      "language": "zh",
-      "shortTitle": "论三位一体"
-    },
-    {
       "key": "epub:The Yellow Wallpaper.epub",
       "filename": "The Yellow Wallpaper.epub",
       "title": "The Yellow Wallpaper and Other Writings",
@@ -133,18 +109,6 @@
       "coverHeight": 686,
       "language": "en",
       "shortTitle": "The Yellow Wallpaper"
-    },
-    {
-      "key": "epub:The Collected Works of W.B. Yeats Volume I.epub",
-      "filename": "The Collected Works of W.B. Yeats Volume I.epub",
-      "title": "The Collected Works of W.B. Yeats Volume I: The Poems: Revised Second Edition",
-      "author": "William Butler Yeats",
-      "url": "https://raw.githubusercontent.com/StellaWQL/recipes-widget/practice/data/books/The%20Collected%20Works%20of%20W.B.%20Yeats%20Volume%20I.epub",
-      "coverUrl": "../assets/covers/12.jpeg",
-      "coverWidth": 825,
-      "coverHeight": 1173,
-      "language": "en",
-      "shortTitle": "The Collected Works of W.B. Yeats Volume I"
     }
   ]
 }
