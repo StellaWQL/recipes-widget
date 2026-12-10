@@ -324,7 +324,7 @@
     --scene-width:min(100vw, 620px, calc(100svh * 1.05));
     --scene-height:100svh;
     width:var(--scene-width); height:100svh; overflow:hidden;
-    background:#f5d8c8 url('./assets/scroll-scene-v3.png') center bottom / 100% auto no-repeat;
+    background:#f5d8c8 url('./assets/scroll-scene-v4_3.png') center bottom / 100% auto no-repeat;
   }
   .room .reader-scene #reader-scene-image,
   .room .reader-scene .scene-canvas { display:none; }
@@ -333,7 +333,7 @@
     width:100%; height:auto; pointer-events:none; user-select:none;
   }
   .room .epub-viewer {
-    top:calc(var(--scene-width) * .475); bottom:max(10px, env(safe-area-inset-bottom));
+    top:max(calc(var(--scene-width) * .315), calc(var(--scene-width) * .233 + 32px)); bottom:max(10px, env(safe-area-inset-bottom));
     left:12%; right:12%; overflow:hidden;
   }
   .room .epub-viewer .epub-container {
@@ -341,14 +341,19 @@
     scrollbar-width:thin; scrollbar-color:rgba(139,88,104,.3) transparent;
   }
   .room .running-left {
-    left:18%; right:18%; top:calc(var(--scene-width) * .35);
+    left:18%; right:18%; top:calc(var(--scene-width) * .233);
     font-size:clamp(16px, 4.3vw, 21px); line-height:1.4;
   }
   .room .running-right, .room .folio,
   .room .reader-previous, .room .reader-next { display:none; }
-  .room .reader-chapters { left:9%; top:0; width:23%; height:calc(var(--scene-width) * .205); }
-  .room .reader-library { left:35%; top:0; width:24%; height:calc(var(--scene-width) * .21); }
-  .room .reader-home { left:64%; top:0; width:27%; height:calc(var(--scene-width) * .21); }
+  /* The smaller props are painted together in scroll-scene-v4_3.png.
+     Match their compact positions while retaining at least 44px touch targets. */
+  .room .reader-chapters,
+  .room .reader-library,
+  .room .reader-home { transform:translate(-50%, -50%); }
+  .room .reader-chapters { left:22.6%; top:calc(var(--scene-width) * .0809); width:14%; height:calc(var(--scene-width) * .13); }
+  .room .reader-library { left:48.4%; top:calc(var(--scene-width) * .0797); width:15%; height:calc(var(--scene-width) * .13); }
+  .room .reader-home { left:75.1%; top:calc(var(--scene-width) * .0856); width:16%; height:calc(var(--scene-width) * .13); }
   .room .reader-scene .scene-hotspot:active { outline:1px solid rgba(132,84,100,.25); outline-offset:0; }
   .room[data-view="reader"] .room-status { bottom:max(16px, env(safe-area-inset-bottom)); }
 }
