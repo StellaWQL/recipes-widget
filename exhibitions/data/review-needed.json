@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T13:09:32+08:00",
+  "events": [
+    {
+      "id": "sww-466b82aa-5c0a-4e4c-bd33-1d186a62694b",
+      "title": "2026上海喵生潮流宠物展览会（秋冬季）",
+      "startDate": "2026-09-16",
+      "endDate": "2027-03-15",
+      "venueId": "sweecc",
+      "category": "生活消费",
+      "organizer": "上海东浩会展经营有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=466b82aa-5c0a-4e4c-bd33-1d186a62694b",
+      "sources": [
+        {
+          "id": "sww-466b82aa-5c0a-4e4c-bd33-1d186a62694b",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=466b82aa-5c0a-4e4c-bd33-1d186a62694b"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "国内展",
+      "reviewReason": "备案跨度超过31天，可能是备案窗口；未确认为实际每天开展的排期，不计入日历。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-224",
+      "title": "迪米特里·德·佩罗：声音剧场",
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-14",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局新展与闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "市文旅局公告确认2026年12月18日开幕；2027年2月14日结束仅见官方详情页搜索索引，详情页本次返回HTTP 500，尚未由可正常读取的馆方完整排期核实。此条不进入日历。",
+      "notes": "场馆临时闭馆至2026年12月15日，本展官方公布的开幕日为12月18日。正常开放时为10:00至21:00，20:00停止入场。",
+      "reviewReason": "开幕12月18日有文旅局公告，结束日仅搜索索引，尚待馆方确认完整展期。"
+    }
+  ]
+}

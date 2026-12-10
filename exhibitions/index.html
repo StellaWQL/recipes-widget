@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#8a6572">
+  <meta name="color-scheme" content="only light">
+  <meta name="darkreader-lock">
+  <meta name="description" content="浦东展会与展览的公开排期。按日期、场馆、行业和参观资格查看，收藏想去的展会，保存到日历。">
+  <title>浦东展期簿 · THE RAVEN</title>
+  <link rel="stylesheet" href="./calendar.css?v=1">
+  <script type="module" src="./calendar.js?v=1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results-heading">跳到展会列表</a>
+  <main class="exhibition-book">
+    <header class="book-heading">
+      <div class="heading-copy">
+        <a class="home-link" href="../index.html" aria-label="回到纸剧场主页"><span aria-hidden="true">‹</span> 回纸剧场</a>
+        <p class="eyebrow">THE RAVEN · PUDONG</p>
+        <h1>浦东展期簿</h1>
+        <p class="intro">查看展期、场馆与参观信息</p>
+      </div>
+      <a class="date-stamp" href="#source-details" id="coverage-link" aria-label="查看数据来源和更新时间">
+        <span>资料更新</span><strong id="stamp-date">待载入</strong><span id="stamp-year">公开排期</span>
+      </a>
+    </header>
+
+    <section class="filter-desk" aria-label="筛选展会">
+      <form id="search-form" role="search" class="search-line">
+        <label for="search-input" class="visually-hidden">搜索展会名称、主办方或关键词</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+        <input id="search-input" type="search" placeholder="找展会、行业或主办方" autocomplete="off" maxlength="120">
+        <button id="clear-search" type="button" class="quiet-button" hidden>清空</button>
+      </form>
+      <div class="select-line">
+        <label>场馆<select id="venue-filter"><option value="">全部场馆</option></select></label>
+        <label>行业<select id="category-filter"><option value="">全部行业</option></select></label>
+        <label>参观<select id="admission-filter"><option value="">全部资格</option><option value="public">公众可参观</option><option value="trade">限专业观众</option><option value="unknown">资格未说明</option></select></label>
+        <button id="reset-filters" type="button" class="quiet-button">重置筛选</button>
+      </div>
+      <nav class="period-tabs" aria-label="展期范围">
+        <button type="button" data-period="upcoming" aria-pressed="true">近期排期</button>
+        <button type="button" data-period="ongoing" aria-pressed="false">展期内</button>
+        <button type="button" data-period="week" aria-pressed="false">本周</button>
+        <button type="button" data-period="month" aria-pressed="false">本月</button>
+        <button type="button" data-period="all" aria-pressed="false">全部排期</button>
+        <button type="button" data-period="favorites" aria-pressed="false">已收藏 <span id="favorite-count">0</span></button>
+        <button id="calendar-toggle" type="button" aria-controls="calendar-panel" aria-expanded="false">展开月历</button>
+      </nav>
+    </section>
+
+    <div id="data-notice" class="data-notice" role="status" hidden></div>
+    <section id="load-error" class="empty-state" hidden aria-live="polite">
+      <h2>展期簿暂时没有打开</h2>
+      <p>请稍后重试。已收藏的标记会保留。</p>
+      <button id="retry-load" type="button" class="paper-button">重新载入</button>
+    </section>
+
+    <div class="book-columns" id="book-columns">
+      <aside id="calendar-panel" class="calendar-panel" aria-label="按月份查看展期" data-open="false">
+        <div class="calendar-topline"><span class="section-label">按日翻阅</span><button id="this-month" type="button" class="quiet-button">回本月</button></div>
+        <div class="month-controls">
+          <button id="previous-month" type="button" class="month-arrow" aria-label="上一个月">‹</button>
+          <label class="month-label"><span class="visually-hidden">选择月份</span><select id="month-select"></select></label>
+          <button id="next-month" type="button" class="month-arrow" aria-label="下一个月">›</button>
+        </div>
+        <div class="week-labels" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+        <div id="calendar-grid" class="calendar-grid" aria-label="月历"></div>
+        <p class="calendar-key"><span class="today-mark" aria-hidden="true"></span>今天<span class="event-mark" aria-hidden="true"></span>数字为当天排期数</p>
+        <p class="calendar-context" id="calendar-context">正在整理展期…</p>
+        <div class="month-note">
+          <p>展期内不代表此刻可入场。</p>
+          <p>开放时段、专业观众限制与预约要求，请查看展会详情和官方公告。</p>
+        </div>
+      </aside>
+
+      <section class="results-panel" aria-labelledby="results-heading">
+        <div class="results-topline">
+          <div><p class="section-label" id="range-caption">公开排期</p><h2 id="results-heading" tabindex="-1" aria-live="polite">正在展开日程…</h2></div>
+          <button id="export-filtered" type="button" class="export-link" disabled>存入日历</button>
+        </div>
+        <div class="selection-summary" id="selection-summary" hidden></div>
+        <div id="event-list" class="event-list" aria-busy="true"></div>
+        <div id="no-results" class="empty-state" hidden>
+          <span class="empty-ornament" aria-hidden="true">✽</span>
+          <h3>这一页还没有收录到展会</h3>
+          <p>可以换个日期或放宽筛选。没有记录不代表当天没有展会。</p>
+          <button id="empty-reset" type="button" class="paper-button">查看近期排期</button>
+        </div>
+        <button id="load-more" type="button" class="load-more" hidden>继续展开</button>
+        <p class="result-footnote" id="result-footnote"></p>
+      </section>
+    </div>
+
+    <footer class="book-footer">
+      <details id="source-details">
+        <summary>收录范围与资料来源 <span id="source-updated"></span></summary>
+        <p>这里汇集当前已收录的浦东公开排期。场馆、主办方公告与展会备案的覆盖范围不同，小型活动及临时变更可能尚未收录。</p>
+        <p>标有备案排期的条目来自会展备案，实际日期和参观条件请继续核对主办方公告。未说明的票价与观众资格不会按免费或公众开放处理。</p>
+        <div id="coverage-list" class="coverage-list"></div>
+        <p class="source-smallprint">收藏保存在当前浏览器。导出的日历文件是当前排期的副本，不会自动同步之后的变更。</p>
+      </details>
+      <p class="footer-brand">THE RAVEN · 纸剧场</p>
+    </footer>
+  </main>
+
+  <dialog id="event-dialog" class="event-dialog" aria-labelledby="detail-title">
+    <div class="detail-toolbar">
+      <button type="button" id="close-detail" class="close-detail" aria-label="关闭展会详情">×</button>
+    </div>
+    <div class="detail-sheet">
+      <p class="eyebrow">展会资料</p>
+      <div id="detail-badges" class="detail-badges"></div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-dates" class="detail-dates"></p>
+      <dl id="detail-fields" class="detail-fields"></dl>
+      <div id="detail-notes" class="detail-notes" hidden></div>
+      <div id="detail-actions" class="detail-actions"></div>
+      <section class="detail-sources" aria-label="展会信息来源"><h3>资料来源</h3><ul id="detail-source-list"></ul><p id="detail-verified"></p></section>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

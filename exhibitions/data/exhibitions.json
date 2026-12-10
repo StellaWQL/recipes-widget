@@ -1,0 +1,2954 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T13:04:52+08:00",
+  "builtAt": "2026-12-10T13:09:32+08:00",
+  "timezone": "Asia/Shanghai",
+  "range": {
+    "from": "2026-12-01",
+    "to": "2027-12-31"
+  },
+  "coverage": [
+    {
+      "id": "sniec",
+      "label": "新国际博览中心展会日程",
+      "url": "https://www.sniec.net/cn/visit_exhibition.php",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+      "scope": "2026-12 至 2027-12 的公开排期，未公布月份可能为空",
+      "venueIds": [
+        "sniec"
+      ],
+      "lastAttemptAt": "2026-12-10T13:04:52+08:00",
+      "error": null,
+      "units": [
+        {
+          "key": "sniec:2026-12",
+          "status": "ok",
+          "records": 17,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-01",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-02",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-03",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-04",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-05",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-06",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-07",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-08",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-09",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-10",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-11",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sniec:2027-12",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        }
+      ]
+    },
+    {
+      "id": "sweecc",
+      "label": "上海世博展览馆公开日历",
+      "url": "https://sweecc.dlg-expo.com/MouldV/ExhibitionArrangement?WenMenuId=81",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+      "scope": "2026-12 至 2027-12 的公开排期，未公布月份可能为空",
+      "venueIds": [
+        "sweecc"
+      ],
+      "lastAttemptAt": "2026-12-10T13:04:52+08:00",
+      "error": null,
+      "units": [
+        {
+          "key": "sweecc:2026-12",
+          "status": "ok",
+          "records": 2,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-01",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-02",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-03",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-04",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-05",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-06",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-07",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-08",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-09",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-10",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-11",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sweecc:2027-12",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        }
+      ]
+    },
+    {
+      "id": "sww",
+      "label": "上海市会展业公共信息服务平台",
+      "url": "https://expo.sww.sh.gov.cn/browser/search-entp-index.jspx?code=SEARCH",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+      "scope": "2026-12 至 2027-12 逐月检索浦东备案，每次查询含前后各一个月，并补充当前公示；备案不等于最终开展及公众入场许可",
+      "venueIds": [
+        "sniec",
+        "sweecc"
+      ],
+      "lastAttemptAt": "2026-12-10T13:04:52+08:00",
+      "error": null,
+      "units": [
+        {
+          "key": "sww",
+          "status": "ok",
+          "records": 53,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": null
+        },
+        {
+          "key": "sww:2026-12",
+          "status": "ok",
+          "records": 47,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2026-11-01",
+            "to": "2027-01-31"
+          }
+        },
+        {
+          "key": "sww:2027-01",
+          "status": "ok",
+          "records": 23,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2026-12-01",
+            "to": "2027-02-28"
+          }
+        },
+        {
+          "key": "sww:2027-02",
+          "status": "ok",
+          "records": 6,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-01-01",
+            "to": "2027-03-31"
+          }
+        },
+        {
+          "key": "sww:2027-03",
+          "status": "ok",
+          "records": 12,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-02-01",
+            "to": "2027-04-30"
+          }
+        },
+        {
+          "key": "sww:2027-04",
+          "status": "ok",
+          "records": 13,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-03-01",
+            "to": "2027-05-31"
+          }
+        },
+        {
+          "key": "sww:2027-05",
+          "status": "ok",
+          "records": 24,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-04-01",
+            "to": "2027-06-30"
+          }
+        },
+        {
+          "key": "sww:2027-06",
+          "status": "ok",
+          "records": 18,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-05-01",
+            "to": "2027-07-31"
+          }
+        },
+        {
+          "key": "sww:2027-07",
+          "status": "ok",
+          "records": 17,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-06-01",
+            "to": "2027-08-31"
+          }
+        },
+        {
+          "key": "sww:2027-08",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-07-01",
+            "to": "2027-09-30"
+          }
+        },
+        {
+          "key": "sww:2027-09",
+          "status": "ok",
+          "records": 0,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-08-01",
+            "to": "2027-10-31"
+          }
+        },
+        {
+          "key": "sww:2027-10",
+          "status": "ok",
+          "records": 5,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-09-01",
+            "to": "2027-11-30"
+          }
+        },
+        {
+          "key": "sww:2027-11",
+          "status": "ok",
+          "records": 5,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-10-01",
+            "to": "2027-12-31"
+          }
+        },
+        {
+          "key": "sww:2027-12",
+          "status": "ok",
+          "records": 5,
+          "lastSuccessAt": "2026-12-10T13:04:52+08:00",
+          "queriedRange": {
+            "from": "2027-11-01",
+            "to": "2028-01-31"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-map",
+      "label": "浦东美术馆官方展览及公告",
+      "url": "https://www.museumofartpd.org.cn/exhibition",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "map"
+      ],
+      "scope": "人工核验2条当前或未来展览，另有1条完整展期待馆方确认；非全量自动同步，需同时查看当前、即将展出与闭馆公告。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-map",
+          "status": "ok",
+          "records": 2,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+          "pendingReview": 1
+        }
+      ]
+    },
+    {
+      "id": "manual-shanghai-museum-east",
+      "label": "上海博物馆东馆官方展览",
+      "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "shanghai-museum-east"
+      ],
+      "scope": "人工核验3条东馆展览，排除黄浦区人民广场馆；非全量自动同步。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-shanghai-museum-east",
+          "status": "ok",
+          "records": 3,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "manual-china-maritime-museum",
+      "label": "中国航海博物馆及主管部门公告",
+      "url": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "china-maritime-museum"
+      ],
+      "scope": "人工核验1条临展，非全量自动同步；年度计划中的月级日期不直接作为开闭幕日。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-china-maritime-museum",
+          "status": "ok",
+          "records": 1,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00"
+        }
+      ]
+    }
+  ],
+  "coverageNote": "汇集已公开的浦东展会排期，未收录不代表没有展会。备案排期与场馆日历分别标注；票价及入场资格以主办方公告为准。",
+  "venues": [
+    {
+      "id": "sniec",
+      "name": "上海新国际博览中心",
+      "shortName": "新国际博览中心",
+      "address": "上海市浦东新区龙阳路2345号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.sniec.net/cn/"
+    },
+    {
+      "id": "sweecc",
+      "name": "上海世博展览馆",
+      "shortName": "世博展览馆",
+      "address": "上海市浦东新区国展路1099号",
+      "district": "浦东新区",
+      "officialUrl": "https://sweecc.dlg-expo.com/"
+    },
+    {
+      "id": "map",
+      "name": "浦东美术馆",
+      "shortName": "浦东美术馆",
+      "address": "上海市浦东新区滨江大道2777号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.museumofartpd.org.cn/",
+      "addressSourceUrl": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "id": "shanghai-museum-east",
+      "name": "上海博物馆东馆",
+      "shortName": "上博东馆",
+      "address": "上海市浦东新区世纪大道1952号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "addressSourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+    },
+    {
+      "id": "china-maritime-museum",
+      "name": "中国航海博物馆",
+      "shortName": "航海博物馆",
+      "address": "上海市浦东新区临港新城申港大道197号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.shmmc.com.cn/",
+      "addressSourceUrl": "https://digital.shmmc.com.cn/gywm.jhtml"
+    }
+  ],
+  "events": [
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-212",
+      "title": "卡罗莱娜·凯塞多：鲸鱼的致敬",
+      "startDate": "2026-02-12",
+      "endDate": "2027-02-21",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局临时闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "浦东美术馆2026年11月16日至12月15日临时闭馆，这段时间即使处于展期内也无法入馆。正常开放时为10:00至21:00，20:00停止入场。",
+      "closures": [
+        {
+          "startDate": "2026-11-16",
+          "endDate": "2026-12-15",
+          "reason": "场馆因布撤展及设施维护临时闭馆",
+          "sourceUrl": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ]
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-zande-2026",
+      "title": "暂得之乐：暂得楼捐赠明清瓷器展",
+      "startDate": "2026-06-17",
+      "endDate": "2027-02-22",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245",
+      "sources": [
+        {
+          "label": "上海博物馆展览详情",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "东馆官方参观指南说明散客免预约，可持有效身份证件入馆；互动体验空间、团队和收费特展另有规则。具体展览票务以官方页面为准。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-silla-2026",
+      "title": "金冠之下：新罗文物精华展",
+      "startDate": "2026-09-23",
+      "endDate": "2027-01-18",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆、韩国国立庆州博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100",
+      "sources": [
+        {
+          "label": "上海博物馆官方开展公告",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100"
+        },
+        {
+          "label": "官方当前展览与展期",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "上海博物馆官方开展公告明确本展自2026年9月23日起向公众免费开放。散客入馆与团队参观规则请查看东馆官方参观指南。",
+        "priceText": "免费",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-maritime-silver-2026",
+      "title": "潮汐：16-20世纪的中外白银流通",
+      "startDate": "2026-11-12",
+      "endDate": "2027-02-22",
+      "venueId": "china-maritime-museum",
+      "organizer": "中国航海博物馆",
+      "officialUrl": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "sourceUrl": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "sources": [
+        {
+          "label": "上海市交通委员会展览报道",
+          "url": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html"
+        },
+        {
+          "label": "中国航海博物馆官方购票须知",
+          "url": "https://tt.shmmc.com.cn/SHMM_WeChat/visit?shelfCode=SHMM01"
+        },
+        {
+          "label": "场馆官方联系地址",
+          "url": "https://digital.shmmc.com.cn/gywm.jhtml"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "场馆官方购票页向公众提供实名参观购票。此条未确认特展是否需另购票，请查看官方购票和展览公告。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "上海市交通委员会官方报道明确开幕日与结束日。",
+      "notes": "中国航海博物馆9:30至16:00开放，15:30停止入馆，周一闭馆（节假日除外）。场馆位于浦东临港，门票不通用于上海潜艇展览馆。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-jewels-2026",
+      "title": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+      "startDate": "2026-11-18",
+      "endDate": "2027-05-05",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆、大都会艺术博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253",
+      "sources": [
+        {
+          "label": "上海博物馆展览详情",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253"
+        },
+        {
+          "label": "官方开展及公众开放公告",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/I00005314"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "上海博物馆官方开展公告明确本展向公众免费开放。散客入馆与团队参观规则请查看东馆官方参观指南。",
+        "priceText": "免费",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "id": "sniec-2939",
+      "title": "2026 上海国际储能技术应用展览会/氢能特展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "雅式展览服务有限公司",
+      "officialUrl": "http://www.es-shanghai.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2939",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-d27f9646-fc26-4d30-9dee-309b6991064e",
+      "title": "2026上海国际冶金工业展览会",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海申仕展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d27f9646-fc26-4d30-9dee-309b6991064e",
+      "sources": [
+        {
+          "id": "sww-d27f9646-fc26-4d30-9dee-309b6991064e",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d27f9646-fc26-4d30-9dee-309b6991064e"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sweecc-3326",
+      "title": "2026上海国际赛事文化及体育用品博览会",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sweecc",
+      "category": "生活消费",
+      "organizer": "上海东浩兰生会展（集团）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://sweecc.dlg-expo.com/MouldV/ExhibitionArrangement?WenMenuId=81",
+      "sources": [
+        {
+          "id": "sweecc-3326",
+          "label": "上海世博展览馆公开日历",
+          "url": "https://sweecc.dlg-expo.com/MouldV/ExhibitionArrangement?WenMenuId=81"
+        },
+        {
+          "id": "sww-66d02054-4e4e-4cf6-8424-a515b0416b81",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=66d02054-4e4e-4cf6-8424-a515b0416b81"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": "1号馆，2号馆",
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-25bcda66-e5ad-489c-a9d1-3d72f9c1c6b6",
+      "title": "2026国际数据中心及云计算产业展览会",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "雅展展览服务(上海)有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=25bcda66-e5ad-489c-a9d1-3d72f9c1c6b6",
+      "sources": [
+        {
+          "id": "sww-25bcda66-e5ad-489c-a9d1-3d72f9c1c6b6",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=25bcda66-e5ad-489c-a9d1-3d72f9c1c6b6"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sniec-2910",
+      "title": "CDCE国际数据中心及云计算产业展览会/绿色智算中心及算力产业展览会",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "雅式展览服务有限公司",
+      "officialUrl": "https://www.cdc-expo.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2910",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2915",
+      "title": "MTM金属世界博览会/ 第17届上海国际钢管展/ 上海国际合金材料展/ 上海国际金属线材展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海申仕展览服务有限公司",
+      "officialUrl": "http://www.mtmexpo.cn/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2915",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2916",
+      "title": "MTM金属世界博览会/ 第22届上海国际铸造压铸、锻造、热处理展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海申仕展览服务有限公司",
+      "officialUrl": "http://www.chinacsfe.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2916",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2914",
+      "title": "MTM金属世界博览会/ 第27届上海国际冶金工业展/ 第13届上海国际耐火材料展/ 中国国际热工技术及工业炉展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海申仕展览服务有限公司",
+      "officialUrl": "http://www.mtmexpo.cn/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2914",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2913",
+      "title": "全球自有品牌产品亚洲展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "商业零售",
+      "organizer": "上海市自有品牌协会 跨采（上海）广告有限公司 上海亚东展览服务有限公司",
+      "officialUrl": "http://www.plfasia.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2913",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2911",
+      "title": "第三十三届中国国际电力设备及技术展览会",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "雅式展览服务有限公司",
+      "officialUrl": "http://www.epchinashow.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2911",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-001909ec-4e33-44cb-9040-403463a831f7",
+      "title": "第八届零售生鲜食材展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "食品饮料",
+      "organizer": "上海市自有品牌协会 上海亚东展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=001909ec-4e33-44cb-9040-403463a831f7",
+      "sources": [
+        {
+          "id": "sww-001909ec-4e33-44cb-9040-403463a831f7",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=001909ec-4e33-44cb-9040-403463a831f7"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-d3b734c3-6ce5-43ec-bcce-4d290577efd8",
+      "title": "第十九届全球零售自有品牌产品亚洲展",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05",
+      "venueId": "sniec",
+      "category": "商业零售",
+      "organizer": "上海市自有品牌协会 上海亚东展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d3b734c3-6ce5-43ec-bcce-4d290577efd8",
+      "sources": [
+        {
+          "id": "sww-d3b734c3-6ce5-43ec-bcce-4d290577efd8",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d3b734c3-6ce5-43ec-bcce-4d290577efd8"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sweecc-3390",
+      "title": "2026 中国国际文具及办公用品展览会",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-06",
+      "venueId": "sweecc",
+      "category": "生活消费",
+      "organizer": "法兰克福展览（上海）有限公司",
+      "officialUrl": "https://paperworldchina.hk.messefrankfurt.com/shanghai/zh-cn.html",
+      "sourceUrl": "https://sweecc.dlg-expo.com/MouldV/ExhibitionArrangement?WenMenuId=81",
+      "sources": [
+        {
+          "id": "sweecc-3390",
+          "label": "上海世博展览馆公开日历",
+          "url": "https://sweecc.dlg-expo.com/MouldV/ExhibitionArrangement?WenMenuId=81"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": "3号馆",
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-8a40d68b-f8eb-4d4c-b0ef-89998641a056",
+      "title": "2026上海半导体暨光通信展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "上海辉科展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=8a40d68b-f8eb-4d4c-b0ef-89998641a056",
+      "sources": [
+        {
+          "id": "sww-8a40d68b-f8eb-4d4c-b0ef-89998641a056",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=8a40d68b-f8eb-4d4c-b0ef-89998641a056"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "国内展"
+    },
+    {
+      "id": "sww-2d2b3302-7224-4939-8022-b74edff681f7",
+      "title": "2026上海国际人形机器人与机器人全产业链展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "上海贝瑞克展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2d2b3302-7224-4939-8022-b74edff681f7",
+      "sources": [
+        {
+          "id": "sww-2d2b3302-7224-4939-8022-b74edff681f7",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2d2b3302-7224-4939-8022-b74edff681f7"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-43f47acb-3c8e-47fd-b288-9b166b9b40dc",
+      "title": "2026上海国际先进轨道交通技术展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "晟格会展（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=43f47acb-3c8e-47fd-b288-9b166b9b40dc",
+      "sources": [
+        {
+          "id": "sww-43f47acb-3c8e-47fd-b288-9b166b9b40dc",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=43f47acb-3c8e-47fd-b288-9b166b9b40dc"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-c70f1038-a792-47c3-92b5-49431ec2623c",
+      "title": "2026上海国际公共交通博览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "晟格会展（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=c70f1038-a792-47c3-92b5-49431ec2623c",
+      "sources": [
+        {
+          "id": "sww-c70f1038-a792-47c3-92b5-49431ec2623c",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=c70f1038-a792-47c3-92b5-49431ec2623c"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sniec-2945",
+      "title": "2026上海国际半导体材料、部件展览会暨光通信技术展",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "博美高展览 ( 上海 ) 有限公司",
+      "officialUrl": "http://www.xse-expo.cn",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2945",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-fed6e7d2-e9c0-4864-81e7-df0005944f4a",
+      "title": "2026上海国际垃圾焚烧发电暨固废处理技术展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "上海怡涵展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=fed6e7d2-e9c0-4864-81e7-df0005944f4a",
+      "sources": [
+        {
+          "id": "sww-fed6e7d2-e9c0-4864-81e7-df0005944f4a",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=fed6e7d2-e9c0-4864-81e7-df0005944f4a"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-67e94a85-dc5e-4599-ab9f-d92ab53d2b8f",
+      "title": "2026上海国际智慧口岸科技装备展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "其他展会",
+      "organizer": "上海港汇智会展有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=67e94a85-dc5e-4599-ab9f-d92ab53d2b8f",
+      "sources": [
+        {
+          "id": "sww-67e94a85-dc5e-4599-ab9f-d92ab53d2b8f",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=67e94a85-dc5e-4599-ab9f-d92ab53d2b8f"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-06ea03aa-27c5-471e-93f9-34b65da3dd4e",
+      "title": "2026上海国际热泵精馏展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "上海怡涵展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=06ea03aa-27c5-471e-93f9-34b65da3dd4e",
+      "sources": [
+        {
+          "id": "sww-06ea03aa-27c5-471e-93f9-34b65da3dd4e",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=06ea03aa-27c5-471e-93f9-34b65da3dd4e"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sniec-2961",
+      "title": "2026上海国际燃烧热能产业展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "上海怡涵展览服务有限公司 沃姆韦尔科技无锡有限公司",
+      "officialUrl": "http://www.cbcte.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2961",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        },
+        {
+          "id": "sww-59ae64b1-75e2-4402-8c3f-b3513470ae8a",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=59ae64b1-75e2-4402-8c3f-b3513470ae8a"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-afb67119-d5bb-4ebe-9655-0da83d7d2930",
+      "title": "2026上海国际蒸发及结晶技术设备展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海怡涵展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=afb67119-d5bb-4ebe-9655-0da83d7d2930",
+      "sources": [
+        {
+          "id": "sww-afb67119-d5bb-4ebe-9655-0da83d7d2930",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=afb67119-d5bb-4ebe-9655-0da83d7d2930"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-eaeff025-d9a8-4a67-b719-3b2ef7a4769c",
+      "title": "2026上海洁净技术与设备展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海展业展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=eaeff025-d9a8-4a67-b719-3b2ef7a4769c",
+      "sources": [
+        {
+          "id": "sww-eaeff025-d9a8-4a67-b719-3b2ef7a4769c",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=eaeff025-d9a8-4a67-b719-3b2ef7a4769c"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-db78f4af-5e1f-40b9-9bd3-710247d22b9d",
+      "title": "2026上海物联网暨消费电子展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "上海辉科展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=db78f4af-5e1f-40b9-9bd3-710247d22b9d",
+      "sources": [
+        {
+          "id": "sww-db78f4af-5e1f-40b9-9bd3-710247d22b9d",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=db78f4af-5e1f-40b9-9bd3-710247d22b9d"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "国内展"
+    },
+    {
+      "id": "sww-f6d79288-593c-45a8-bd23-21fb2c6a3553",
+      "title": "2026亚洲保温展",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海展业展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f6d79288-593c-45a8-bd23-21fb2c6a3553",
+      "sources": [
+        {
+          "id": "sww-f6d79288-593c-45a8-bd23-21fb2c6a3553",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f6d79288-593c-45a8-bd23-21fb2c6a3553"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-cb87a810-5fb8-432b-8d70-3c3cdcd118c3",
+      "title": "2026亚洲绿色工厂设计、建设及厂务展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "其他展会",
+      "organizer": "上海展业展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=cb87a810-5fb8-432b-8d70-3c3cdcd118c3",
+      "sources": [
+        {
+          "id": "sww-cb87a810-5fb8-432b-8d70-3c3cdcd118c3",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=cb87a810-5fb8-432b-8d70-3c3cdcd118c3"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sniec-2940",
+      "title": "2026全球物联网大会/2026全球消费电子展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "上海辉科展览服务有限公司",
+      "officialUrl": "http://www.giotexpo.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2940",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sww-a589a9a1-9f22-400a-99df-df1bc0cbefb7",
+      "title": "2026第17届上海国际热管理材料技术博览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "博寒展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=a589a9a1-9f22-400a-99df-df1bc0cbefb7",
+      "sources": [
+        {
+          "id": "sww-a589a9a1-9f22-400a-99df-df1bc0cbefb7",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=a589a9a1-9f22-400a-99df-df1bc0cbefb7"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-5bf7b2c1-c746-48b0-82f3-fe2305f8fb9e",
+      "title": "2026第八届上海国际算力数据中心液冷技术展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "博寒展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=5bf7b2c1-c746-48b0-82f3-fe2305f8fb9e",
+      "sources": [
+        {
+          "id": "sww-5bf7b2c1-c746-48b0-82f3-fe2305f8fb9e",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=5bf7b2c1-c746-48b0-82f3-fe2305f8fb9e"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sniec-2912",
+      "title": "上海国际发泡材料技术工业展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "北京汇捷通国际展览有限公司",
+      "officialUrl": "http://www.interfoam.cn",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2912",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        },
+        {
+          "id": "sww-2657c639-2b59-4a18-aa6a-10da8d45cc28",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2657c639-2b59-4a18-aa6a-10da8d45cc28"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2918",
+      "title": "上海国际蒸发及结晶技术设备展览会/上海国际垃圾焚烧发电暨固废处理技术展览会/上海废弃物处理及资源利用展览会/上海国际热泵精馏展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "上海怡涵展览服务有限公司",
+      "officialUrl": "http://www.shecexpo.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2918",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2925",
+      "title": "第15届上海国际客车展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "晟格会展（上海）有限公司",
+      "officialUrl": "http://www.busexpo.cn/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2925",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        },
+        {
+          "id": "sww-b6e35627-37b9-4d37-8505-e272189a0dbb",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=b6e35627-37b9-4d37-8505-e272189a0dbb"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2829",
+      "title": "第17届上海国际热管理材料技术博览会/第8届上海国际数据中心液冷技术展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "博寒展览（上海）有限公司",
+      "officialUrl": "http://www.amchinaexpo.cn/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2829",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2926",
+      "title": "第21届上海国际先进轨道交通技术展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "晟格会展（上海）有限公司",
+      "officialUrl": "http://www.artsexpo.cn/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2926",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2921",
+      "title": "第23届亚洲保温展/亚洲绿色工厂设计、建设及厂务大会暨展览会/上海洁净技术与设备展览会",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "工业制造",
+      "organizer": "上海展业展览有限公司",
+      "officialUrl": "http://www.timexpochina.com/",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2921",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "id": "sniec-2958",
+      "title": "第五届EESA储能展",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "储能领跑者联盟",
+      "officialUrl": "http://www.eesaexpo.com",
+      "sourceUrl": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12",
+      "sources": [
+        {
+          "id": "sniec-2958",
+          "label": "新国际博览中心展会日程",
+          "url": "https://www.sniec.net/cn/visit_exhibition.php?month=2026-12"
+        },
+        {
+          "id": "sww-9a8c23cf-8699-4cac-964c-03b1224811c7",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=9a8c23cf-8699-4cac-964c-03b1224811c7"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "venue",
+      "dateNote": "场馆公布的排期，临行前请复核主办方最新公告。",
+      "notes": ""
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-223",
+      "title": "达明安·赫斯特：制造相信",
+      "startDate": "2026-12-16",
+      "endDate": "2027-08-15",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局临时闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "场馆临时闭馆至2026年12月15日，本展官方公布的开幕日为12月16日。正常开放时为10:00至21:00，20:00停止入场。"
+    },
+    {
+      "id": "sww-16c1622b-f1ea-4572-8207-c12d0ea3c09e",
+      "title": "2027慕尼黑上海机器人及自动化技术展览会",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-10",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=16c1622b-f1ea-4572-8207-c12d0ea3c09e",
+      "sources": [
+        {
+          "id": "sww-16c1622b-f1ea-4572-8207-c12d0ea3c09e",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=16c1622b-f1ea-4572-8207-c12d0ea3c09e"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-aad40295-d904-4b3b-97ec-4e17b82c412d",
+      "title": "2027慕尼黑激光与光电中国展",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-10",
+      "venueId": "sniec",
+      "category": "其他展会",
+      "organizer": "慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=aad40295-d904-4b3b-97ec-4e17b82c412d",
+      "sources": [
+        {
+          "id": "sww-aad40295-d904-4b3b-97ec-4e17b82c412d",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=aad40295-d904-4b3b-97ec-4e17b82c412d"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "地方同意，待国家有关部门核准",
+      "filingType": "部级展会"
+    },
+    {
+      "id": "sww-2617bf69-9a2c-4e19-b6ee-9a7b66440905",
+      "title": "2027国际件杂货运输展",
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-18",
+      "venueId": "sweecc",
+      "category": "汽车交通",
+      "organizer": "上海浩成展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2617bf69-9a2c-4e19-b6ee-9a7b66440905",
+      "sources": [
+        {
+          "id": "sww-2617bf69-9a2c-4e19-b6ee-9a7b66440905",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2617bf69-9a2c-4e19-b6ee-9a7b66440905"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-90985ae6-09f0-4419-83bf-c6109031ac5b",
+      "title": "2027第二届上海国际商业航天展览会",
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-19",
+      "venueId": "sweecc",
+      "category": "商业零售",
+      "organizer": "上海励闻展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=90985ae6-09f0-4419-83bf-c6109031ac5b",
+      "sources": [
+        {
+          "id": "sww-90985ae6-09f0-4419-83bf-c6109031ac5b",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=90985ae6-09f0-4419-83bf-c6109031ac5b"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-da445c43-f4ad-4c51-b57b-4c4ca25f03a0",
+      "title": "第21届上海国际袜业采购交易会",
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-24",
+      "venueId": "sweecc",
+      "category": "生活消费",
+      "organizer": "上海艾歌展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=da445c43-f4ad-4c51-b57b-4c4ca25f03a0",
+      "sources": [
+        {
+          "id": "sww-da445c43-f4ad-4c51-b57b-4c4ca25f03a0",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=da445c43-f4ad-4c51-b57b-4c4ca25f03a0"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-55301bd7-b05e-45a2-a987-d4328db6c490",
+      "title": "2027慕尼黑电子生产设备中国展",
+      "startDate": "2027-03-24",
+      "endDate": "2027-03-26",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55301bd7-b05e-45a2-a987-d4328db6c490",
+      "sources": [
+        {
+          "id": "sww-55301bd7-b05e-45a2-a987-d4328db6c490",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55301bd7-b05e-45a2-a987-d4328db6c490"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "地方同意，待国家有关部门核准",
+      "filingType": "部级展会"
+    },
+    {
+      "id": "sww-adca11ef-33cd-41d3-9ba7-59f42654fb89",
+      "title": "2027中国国际染料工业及有机颜料、纺织化学品展览会",
+      "startDate": "2027-04-14",
+      "endDate": "2027-04-16",
+      "venueId": "sweecc",
+      "category": "食品饮料",
+      "organizer": "上海市国际展览（集团）有限公司 中国染料工业协会,中国印染行业协会",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=adca11ef-33cd-41d3-9ba7-59f42654fb89",
+      "sources": [
+        {
+          "id": "sww-adca11ef-33cd-41d3-9ba7-59f42654fb89",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=adca11ef-33cd-41d3-9ba7-59f42654fb89"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "地方同意，待国家有关部门核准",
+      "filingType": "部级展会"
+    },
+    {
+      "id": "sww-440bbd9a-2801-4d13-a7aa-9751649e927e",
+      "title": "2027慕尼黑电子中国展",
+      "startDate": "2027-04-14",
+      "endDate": "2027-04-16",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=440bbd9a-2801-4d13-a7aa-9751649e927e",
+      "sources": [
+        {
+          "id": "sww-440bbd9a-2801-4d13-a7aa-9751649e927e",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=440bbd9a-2801-4d13-a7aa-9751649e927e"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "地方同意，待国家有关部门核准",
+      "filingType": "部级展会"
+    },
+    {
+      "id": "sww-0fd44245-7d9f-4d61-9bb3-ec2803ca4cc6",
+      "title": "2027上海国际氢能技术及绿色燃料产业展览会",
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-22",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "中贸慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=0fd44245-7d9f-4d61-9bb3-ec2803ca4cc6",
+      "sources": [
+        {
+          "id": "sww-0fd44245-7d9f-4d61-9bb3-ec2803ca4cc6",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=0fd44245-7d9f-4d61-9bb3-ec2803ca4cc6"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-e301020a-979e-4cc8-a0ad-ca77602cc4c2",
+      "title": "2027上海国际碳捕集、利用与封存技术展览会",
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-22",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "中贸慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=e301020a-979e-4cc8-a0ad-ca77602cc4c2",
+      "sources": [
+        {
+          "id": "sww-e301020a-979e-4cc8-a0ad-ca77602cc4c2",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=e301020a-979e-4cc8-a0ad-ca77602cc4c2"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-1bfa98c4-e933-47fa-b34a-cf8c93e4fab5",
+      "title": "2027上海国际资源再生与回收利用展览会",
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-22",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "中贸慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=1bfa98c4-e933-47fa-b34a-cf8c93e4fab5",
+      "sources": [
+        {
+          "id": "sww-1bfa98c4-e933-47fa-b34a-cf8c93e4fab5",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=1bfa98c4-e933-47fa-b34a-cf8c93e4fab5"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-eee85bed-9493-4044-be35-168bb70a4f66",
+      "title": "第28届上海国际环博会",
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-22",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "中贸慕尼黑展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=eee85bed-9493-4044-be35-168bb70a4f66",
+      "sources": [
+        {
+          "id": "sww-eee85bed-9493-4044-be35-168bb70a4f66",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=eee85bed-9493-4044-be35-168bb70a4f66"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-64f87ef8-15a7-4307-8e25-0feabac85fcf",
+      "title": "2027西雅国际食品和饮料展览会（上海）",
+      "startDate": "2027-05-18",
+      "endDate": "2027-05-20",
+      "venueId": "sniec",
+      "category": "食品饮料",
+      "organizer": "北京西雅展览有限公司 高美艾博展览集团,中国商业联合会,北京爱博西雅展览有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=64f87ef8-15a7-4307-8e25-0feabac85fcf",
+      "sources": [
+        {
+          "id": "sww-64f87ef8-15a7-4307-8e25-0feabac85fcf",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=64f87ef8-15a7-4307-8e25-0feabac85fcf"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "地方同意，待国家有关部门核准",
+      "filingType": "部级展会"
+    },
+    {
+      "id": "sww-d04a71c2-9141-4cc5-a74a-9cb99b762528",
+      "title": "2027上海国际新能源汽车热管理技术展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d04a71c2-9141-4cc5-a74a-9cb99b762528",
+      "sources": [
+        {
+          "id": "sww-d04a71c2-9141-4cc5-a74a-9cb99b762528",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d04a71c2-9141-4cc5-a74a-9cb99b762528"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-c41f0904-16e6-4506-9a8f-cf24ec44172a",
+      "title": "2027上海国际机器人应用及出口展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=c41f0904-16e6-4506-9a8f-cf24ec44172a",
+      "sources": [
+        {
+          "id": "sww-c41f0904-16e6-4506-9a8f-cf24ec44172a",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=c41f0904-16e6-4506-9a8f-cf24ec44172a"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-5b38f3d5-44f0-4c29-9493-c9afd3b382f8",
+      "title": "2027上海国际汽车动力系统技术展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=5b38f3d5-44f0-4c29-9493-c9afd3b382f8",
+      "sources": [
+        {
+          "id": "sww-5b38f3d5-44f0-4c29-9493-c9afd3b382f8",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=5b38f3d5-44f0-4c29-9493-c9afd3b382f8"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-03db6434-821d-4f8b-a93e-3822091dc2ba",
+      "title": "2027上海国际汽车底盘系统技术展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=03db6434-821d-4f8b-a93e-3822091dc2ba",
+      "sources": [
+        {
+          "id": "sww-03db6434-821d-4f8b-a93e-3822091dc2ba",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=03db6434-821d-4f8b-a93e-3822091dc2ba"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-6669fdb8-2152-41ab-b0ae-2bcadb0f2c1a",
+      "title": "2027上海国际汽车座椅系统技术展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=6669fdb8-2152-41ab-b0ae-2bcadb0f2c1a",
+      "sources": [
+        {
+          "id": "sww-6669fdb8-2152-41ab-b0ae-2bcadb0f2c1a",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=6669fdb8-2152-41ab-b0ae-2bcadb0f2c1a"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-9b17e05c-7237-432c-ba7e-97d8e7e35b3d",
+      "title": "2027上海国际汽车技术及零部件展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=9b17e05c-7237-432c-ba7e-97d8e7e35b3d",
+      "sources": [
+        {
+          "id": "sww-9b17e05c-7237-432c-ba7e-97d8e7e35b3d",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=9b17e05c-7237-432c-ba7e-97d8e7e35b3d"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-928dc5cb-aa17-4d1d-9e72-881cde9a7781",
+      "title": "2027上海国际汽车测试技术展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "汽车交通",
+      "organizer": "拉丰（上海）商务咨询有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=928dc5cb-aa17-4d1d-9e72-881cde9a7781",
+      "sources": [
+        {
+          "id": "sww-928dc5cb-aa17-4d1d-9e72-881cde9a7781",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=928dc5cb-aa17-4d1d-9e72-881cde9a7781"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-7046e3f8-3deb-42fa-a05b-a54f5b9e092d",
+      "title": "第13届上海国际数据中心及智算中心供配电展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "电子科技",
+      "organizer": "隆高展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=7046e3f8-3deb-42fa-a05b-a54f5b9e092d",
+      "sources": [
+        {
+          "id": "sww-7046e3f8-3deb-42fa-a05b-a54f5b9e092d",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=7046e3f8-3deb-42fa-a05b-a54f5b9e092d"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-8e900e71-1f00-4980-8310-d4c4084cc6c1",
+      "title": "第16届上海国际长时储能及液流电池展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "隆高展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=8e900e71-1f00-4980-8310-d4c4084cc6c1",
+      "sources": [
+        {
+          "id": "sww-8e900e71-1f00-4980-8310-d4c4084cc6c1",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=8e900e71-1f00-4980-8310-d4c4084cc6c1"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-3340709d-3be9-4126-abf9-6a52b7bcf6a7",
+      "title": "第26届上海国际动力设备及发电机组展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "隆高展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=3340709d-3be9-4126-abf9-6a52b7bcf6a7",
+      "sources": [
+        {
+          "id": "sww-3340709d-3be9-4126-abf9-6a52b7bcf6a7",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=3340709d-3be9-4126-abf9-6a52b7bcf6a7"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-932c3c1b-2b88-4f4a-8def-47af67b485fb",
+      "title": "第27届上海国际新型电力装备及变压器展览会",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "venueId": "sniec",
+      "category": "能源环保",
+      "organizer": "隆高展览（上海）有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=932c3c1b-2b88-4f4a-8def-47af67b485fb",
+      "sources": [
+        {
+          "id": "sww-932c3c1b-2b88-4f4a-8def-47af67b485fb",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=932c3c1b-2b88-4f4a-8def-47af67b485fb"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-3d88df1c-48e9-401c-9b5b-4e998d6c8716",
+      "title": "2027上海国际养老产业及康复展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=3d88df1c-48e9-401c-9b5b-4e998d6c8716",
+      "sources": [
+        {
+          "id": "sww-3d88df1c-48e9-401c-9b5b-4e998d6c8716",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=3d88df1c-48e9-401c-9b5b-4e998d6c8716"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-f5acf496-c853-46bc-a77b-dba349a815e8",
+      "title": "2027上海国际医疗器械展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f5acf496-c853-46bc-a77b-dba349a815e8",
+      "sources": [
+        {
+          "id": "sww-f5acf496-c853-46bc-a77b-dba349a815e8",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f5acf496-c853-46bc-a77b-dba349a815e8"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-886e8fda-1f7c-4e65-b882-a5e6723f1ca2",
+      "title": "2027上海国际医疗用品及敷料耗材展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=886e8fda-1f7c-4e65-b882-a5e6723f1ca2",
+      "sources": [
+        {
+          "id": "sww-886e8fda-1f7c-4e65-b882-a5e6723f1ca2",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=886e8fda-1f7c-4e65-b882-a5e6723f1ca2"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-55b05ddc-654c-40b8-a501-ee548391607f",
+      "title": "2027上海国际家庭医疗健康用品展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55b05ddc-654c-40b8-a501-ee548391607f",
+      "sources": [
+        {
+          "id": "sww-55b05ddc-654c-40b8-a501-ee548391607f",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55b05ddc-654c-40b8-a501-ee548391607f"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-939fb2ff-d01e-4f7c-826b-8924cfadf30f",
+      "title": "2027上海国际检验医学及体外诊断试剂展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=939fb2ff-d01e-4f7c-826b-8924cfadf30f",
+      "sources": [
+        {
+          "id": "sww-939fb2ff-d01e-4f7c-826b-8924cfadf30f",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=939fb2ff-d01e-4f7c-826b-8924cfadf30f"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-e14943c2-a3f2-4190-8b2b-0817a00dfe32",
+      "title": "2027上海国际脑机接口技术展览会",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-25",
+      "venueId": "sweecc",
+      "category": "医疗健康",
+      "organizer": "上海聚亿展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=e14943c2-a3f2-4190-8b2b-0817a00dfe32",
+      "sources": [
+        {
+          "id": "sww-e14943c2-a3f2-4190-8b2b-0817a00dfe32",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=e14943c2-a3f2-4190-8b2b-0817a00dfe32"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-55f32327-e4c4-43a2-ada4-cc43058fc1b8",
+      "title": "2027第九届上海国际个人护理博览会",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-12",
+      "venueId": "sniec",
+      "category": "美容护理",
+      "organizer": "上海迎河展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55f32327-e4c4-43a2-ada4-cc43058fc1b8",
+      "sources": [
+        {
+          "id": "sww-55f32327-e4c4-43a2-ada4-cc43058fc1b8",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=55f32327-e4c4-43a2-ada4-cc43058fc1b8"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-dac75611-165a-443a-9528-00cd52195ce6",
+      "title": "2027第九届上海国际卫生护理用品展览会",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-12",
+      "venueId": "sniec",
+      "category": "美容护理",
+      "organizer": "上海迎河展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=dac75611-165a-443a-9528-00cd52195ce6",
+      "sources": [
+        {
+          "id": "sww-dac75611-165a-443a-9528-00cd52195ce6",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=dac75611-165a-443a-9528-00cd52195ce6"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-fd0b4f5b-71b3-4c46-b88b-8806e3d16244",
+      "title": "2027第九届上海国际口腔清洁护理用品展览会",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-12",
+      "venueId": "sniec",
+      "category": "美容护理",
+      "organizer": "上海迎河展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=fd0b4f5b-71b3-4c46-b88b-8806e3d16244",
+      "sources": [
+        {
+          "id": "sww-fd0b4f5b-71b3-4c46-b88b-8806e3d16244",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=fd0b4f5b-71b3-4c46-b88b-8806e3d16244"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-04ab6684-5e68-48fa-a356-3aaaa51752aa",
+      "title": "2027第九届上海国际家庭清洁护理用品展览会",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-12",
+      "venueId": "sniec",
+      "category": "美容护理",
+      "organizer": "上海迎河展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=04ab6684-5e68-48fa-a356-3aaaa51752aa",
+      "sources": [
+        {
+          "id": "sww-04ab6684-5e68-48fa-a356-3aaaa51752aa",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=04ab6684-5e68-48fa-a356-3aaaa51752aa"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    },
+    {
+      "id": "sww-daf69185-e85a-43a0-82e6-a34416a4373f",
+      "title": "2027第九届上海国际洗护用品展览会",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-12",
+      "venueId": "sniec",
+      "category": "美容护理",
+      "organizer": "上海迎河展览服务有限公司",
+      "officialUrl": null,
+      "sourceUrl": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=daf69185-e85a-43a0-82e6-a34416a4373f",
+      "sources": [
+        {
+          "id": "sww-daf69185-e85a-43a0-82e6-a34416a4373f",
+          "label": "上海市会展业公共信息服务平台",
+          "url": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=daf69185-e85a-43a0-82e6-a34416a4373f"
+        }
+      ],
+      "admission": {
+        "type": "unknown",
+        "memo": "官方排期未说明观众资格，请在出发前查看主办方要求。",
+        "priceText": "未公布",
+        "registrationUrl": null
+      },
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T13:04:52+08:00",
+      "dateConfidence": "filing",
+      "dateNote": "政府备案排期，实际开展时间待主办方核实。",
+      "notes": "",
+      "filingType": "涉外经济技术展"
+    }
+  ],
+  "pendingReviewCount": 2
+}

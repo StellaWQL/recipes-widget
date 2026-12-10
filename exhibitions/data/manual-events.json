@@ -1,0 +1,365 @@
+{
+  "venues": [
+    {
+      "id": "map",
+      "name": "浦东美术馆",
+      "shortName": "浦东美术馆",
+      "address": "上海市浦东新区滨江大道2777号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.museumofartpd.org.cn/",
+      "addressSourceUrl": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "id": "shanghai-museum-east",
+      "name": "上海博物馆东馆",
+      "shortName": "上博东馆",
+      "address": "上海市浦东新区世纪大道1952号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "addressSourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+    },
+    {
+      "id": "china-maritime-museum",
+      "name": "中国航海博物馆",
+      "shortName": "航海博物馆",
+      "address": "上海市浦东新区临港新城申港大道197号",
+      "district": "浦东新区",
+      "officialUrl": "https://www.shmmc.com.cn/",
+      "addressSourceUrl": "https://digital.shmmc.com.cn/gywm.jhtml"
+    }
+  ],
+  "events": [
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-212",
+      "title": "卡罗莱娜·凯塞多：鲸鱼的致敬",
+      "startDate": "2026-02-12",
+      "endDate": "2027-02-21",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=212"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局临时闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "浦东美术馆2026年11月16日至12月15日临时闭馆，这段时间即使处于展期内也无法入馆。正常开放时为10:00至21:00，20:00停止入场。",
+      "closures": [
+        {
+          "startDate": "2026-11-16",
+          "endDate": "2026-12-15",
+          "reason": "场馆因布撤展及设施维护临时闭馆",
+          "sourceUrl": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ]
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-223",
+      "title": "达明安·赫斯特：制造相信",
+      "startDate": "2026-12-16",
+      "endDate": "2027-08-15",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=223"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局临时闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "场馆临时闭馆至2026年12月15日，本展官方公布的开幕日为12月16日。正常开放时为10:00至21:00，20:00停止入场。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-jewels-2026",
+      "title": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+      "startDate": "2026-11-18",
+      "endDate": "2027-05-05",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆、大都会艺术博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253",
+      "sources": [
+        {
+          "label": "上海博物馆展览详情",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/E00004253"
+        },
+        {
+          "label": "官方开展及公众开放公告",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/I00005314"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "上海博物馆官方开展公告明确本展向公众免费开放。散客入馆与团队参观规则请查看东馆官方参观指南。",
+        "priceText": "免费",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-silla-2026",
+      "title": "金冠之下：新罗文物精华展",
+      "startDate": "2026-09-23",
+      "endDate": "2027-01-18",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆、韩国国立庆州博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100",
+      "sources": [
+        {
+          "label": "上海博物馆官方开展公告",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005100"
+        },
+        {
+          "label": "官方当前展览与展期",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "上海博物馆官方开展公告明确本展自2026年9月23日起向公众免费开放。散客入馆与团队参观规则请查看东馆官方参观指南。",
+        "priceText": "免费",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-shanghai-east-zande-2026",
+      "title": "暂得之乐：暂得楼捐赠明清瓷器展",
+      "startDate": "2026-06-17",
+      "endDate": "2027-02-22",
+      "venueId": "shanghai-museum-east",
+      "organizer": "上海博物馆",
+      "officialUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245",
+      "sourceUrl": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245",
+      "sources": [
+        {
+          "label": "上海博物馆展览详情",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004245"
+        },
+        {
+          "label": "东馆参观指南与浦东地址",
+          "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/service/visit-east"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "东馆官方参观指南说明散客免预约，可持有效身份证件入馆；互动体验空间、团队和收费特展另有规则。具体展览票务以官方页面为准。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "官方已公布展期，实际开放日及临时调整以场馆最新公告为准。",
+      "notes": "展览位于浦东的上海博物馆东馆。东馆10:00至18:00开放，17:00停止入场，周二闭馆（国定节假日除外）。"
+    },
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-maritime-silver-2026",
+      "title": "潮汐：16-20世纪的中外白银流通",
+      "startDate": "2026-11-12",
+      "endDate": "2027-02-22",
+      "venueId": "china-maritime-museum",
+      "organizer": "中国航海博物馆",
+      "officialUrl": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "sourceUrl": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "sources": [
+        {
+          "label": "上海市交通委员会展览报道",
+          "url": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html"
+        },
+        {
+          "label": "中国航海博物馆官方购票须知",
+          "url": "https://tt.shmmc.com.cn/SHMM_WeChat/visit?shelfCode=SHMM01"
+        },
+        {
+          "label": "场馆官方联系地址",
+          "url": "https://digital.shmmc.com.cn/gywm.jhtml"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "场馆官方购票页向公众提供实名参观购票。此条未确认特展是否需另购票，请查看官方购票和展览公告。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "上海市交通委员会官方报道明确开幕日与结束日。",
+      "notes": "中国航海博物馆9:30至16:00开放，15:30停止入馆，周一闭馆（节假日除外）。场馆位于浦东临港，门票不通用于上海潜艇展览馆。"
+    }
+  ],
+  "coverage": [
+    {
+      "id": "manual-map",
+      "label": "浦东美术馆官方展览及公告",
+      "url": "https://www.museumofartpd.org.cn/exhibition",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "map"
+      ],
+      "scope": "人工核验2条当前或未来展览，另有1条完整展期待馆方确认；非全量自动同步，需同时查看当前、即将展出与闭馆公告。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-map",
+          "status": "ok",
+          "records": 2,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+          "pendingReview": 1
+        }
+      ]
+    },
+    {
+      "id": "manual-shanghai-museum-east",
+      "label": "上海博物馆东馆官方展览",
+      "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "shanghai-museum-east"
+      ],
+      "scope": "人工核验3条东馆展览，排除黄浦区人民广场馆；非全量自动同步。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-shanghai-museum-east",
+          "status": "ok",
+          "records": 3,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "manual-china-maritime-museum",
+      "label": "中国航海博物馆及主管部门公告",
+      "url": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "status": "partial",
+      "lastSuccessAt": "2026-12-10T00:00:00+08:00",
+      "lastAttemptAt": "2026-12-10T00:00:00+08:00",
+      "venueIds": [
+        "china-maritime-museum"
+      ],
+      "scope": "人工核验1条临展，非全量自动同步；年度计划中的月级日期不直接作为开闭幕日。",
+      "error": null,
+      "units": [
+        {
+          "key": "manual-china-maritime-museum",
+          "status": "ok",
+          "records": 1,
+          "lastSuccessAt": "2026-12-10T00:00:00+08:00"
+        }
+      ]
+    }
+  ],
+  "pendingReview": [
+    {
+      "category": "艺术与文化",
+      "halls": null,
+      "status": "announced",
+      "verifiedAt": "2026-12-10T00:00:00+08:00",
+      "dateConfidence": "organizer",
+      "id": "manual-map-224",
+      "title": "迪米特里·德·佩罗：声音剧场",
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-14",
+      "venueId": "map",
+      "organizer": "",
+      "officialUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224",
+      "sourceUrl": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224",
+      "sources": [
+        {
+          "label": "浦东美术馆展览详情",
+          "url": "https://www.museumofartpd.org.cn/exhibitiondetail?id=224"
+        },
+        {
+          "label": "官方参观指南与浦东地址",
+          "url": "https://www.museumofartpd.org.cn/visit"
+        },
+        {
+          "label": "上海市文旅局新展与闭馆公告",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+        }
+      ],
+      "admission": {
+        "type": "public",
+        "memo": "官方参观指南说明凭票入馆，日常无需提前预约；人流高峰可能限流并实行分时预约。票价、通票与具体展览适用范围请查看官方票务。",
+        "priceText": "以官方预约页面为准",
+        "registrationUrl": null
+      },
+      "dateNote": "市文旅局公告确认2026年12月18日开幕；2027年2月14日结束仅见官方详情页搜索索引，详情页本次返回HTTP 500，尚未由可正常读取的馆方完整排期核实。此条不进入日历。",
+      "notes": "场馆临时闭馆至2026年12月15日，本展官方公布的开幕日为12月18日。正常开放时为10:00至21:00，20:00停止入场。",
+      "reviewReason": "开幕12月18日有文旅局公告，结束日仅搜索索引，尚待馆方确认完整展期。"
+    }
+  ]
+}
