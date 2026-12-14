@@ -1,0 +1,36 @@
+.raven-lily-entry {
+  position: absolute;
+  left: 92.70%;
+  top: 62.91%;
+  width: max(5.2%, 44px);
+  height: max(9%, 44px);
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  appearance: none;
+  border: 0;
+  border-radius: 45%;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.raven-lily-entry:focus-visible {
+  outline: 1px dashed rgba(247, 230, 201, .85);
+  outline-offset: -5px;
+}
+.raven-lily-motion {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  visibility: hidden;
+}
+.raven-lily-motion[data-moving="true"] { visibility: visible; }
+@media (prefers-reduced-motion: reduce) {
+  .raven-lily-motion { display: none; }
+}

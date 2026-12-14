@@ -12,10 +12,31 @@
   <link rel="stylesheet" href="./styles/cinema-entry.css?v=4">
   <link rel="stylesheet" href="./styles/tarot.css?v=room-1.4" data-raven-tarot-style>
   <link rel="stylesheet" href="./styles/reader.css?v=16">
+<!-- raven-holiday-v1:start -->
+<link rel="stylesheet" href="./holiday/holiday.css?v=1">
+<link rel="stylesheet" href="./holiday/lily.css?v=1">
+<script defer src="./holiday/holiday.js?v=1"></script>
+<script defer src="./holiday/entry.js?v=1"></script>
+<!-- raven-holiday-v1:end -->
+<!-- raven-first-paint-v1:start -->
+<style id="raven-first-paint-critical">
+  .stage-frame[data-raven-first-paint-guard]:not([data-raven-scene-state="ready"]) > * {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  .stage-frame[data-raven-first-paint-guard]:not([data-raven-scene-state="ready"]) {
+    box-shadow: none !important;
+  }
+  html:not([data-raven-first-paint="ready"]) body::before {
+    visibility: hidden !important;
+  }
+</style>
+<script defer src="./first-paint/guard-v1.js" data-timeout-ms="20000"></script>
+<!-- raven-first-paint-v1:end -->
 </head>
 <body>
   <main id="theatre" aria-label="纸剧场">
-    <div class="stage-frame" data-box-hinge-origin="531 697" data-box-hinge-vector="205 -55" data-box-closed-depth="106 69" data-box-opening-rise="67.489509 -176.702788" data-box-open-angle="100">
+    <div class="stage-frame" data-box-hinge-origin="531 697" data-box-hinge-vector="205 -55" data-box-closed-depth="106 69" data-box-opening-rise="67.489509 -176.702788" data-box-open-angle="100" data-raven-first-paint-guard>
       <img class="stage-art" src="./assets/art/paper-theatre-original-muted.png" alt="" fetchpriority="high" draggable="false">
       <svg class="scene-overlay" viewBox="0 0 1672 941" aria-hidden="true" focusable="false">
         <defs>
@@ -376,6 +397,6 @@
   <script src="./js/cinema-entry.js?v=2"></script>
   <script src="./js/reader-entry.js?v=1"></script>
   <script src="./js/exhibitions-entry.js?v=1"></script>
-  <script type="module" src="./js/app.js?v=21"></script>
+  <script type="module" src="./js/app.js?v=21&amp;fp=20261214v1"></script>
 </body>
 </html>

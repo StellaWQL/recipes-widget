@@ -123,10 +123,10 @@ const stage=document.querySelector('.stage-frame');
 theatreMotion=initTheatreMotion(stage,{onActivate:openTool});
 initBoxHinge(stage);
 // Reveal the layered scene only after every painted component has decoded.
-Promise.all(['paper-theatre-original-muted.png','paper-theatre-local-clean-v10.png','paper-theatre-micro-clean-v10.png','paper-props-scene-v8.png','paper-theatre-box-open.png','paper-theatre-box-closed.png','paper-props.png','tarot-back.png','paper-theatre-bird-flowers-v11.png','paper-flower-left-v11.png','paper-theatre-local-repairs-v12.png','paper-theatre-architecture-v13.png', 'paper-theatre-local-repairs-v14.png', 'paper-theatre-stair-trim-v15.png', 'paper-pear-v14.png','city-light-second-painted.png','curtain-pair.png'].map(name=>{
-  const image=new Image();image.src=new URL('../assets/art/'+name,import.meta.url).href;
-  return image.decode();
-})).then(()=>stage.classList.add('is-art-ready')).catch(()=>{});
+// raven-first-paint-v1:start
+stage.setAttribute('data-raven-scene-initialized', 'true');
+stage.dispatchEvent(new Event('raven:scene-initialized', { bubbles: true }));
+// raven-first-paint-v1:end
 const initial=location.hash.slice(1);
 if(new URLSearchParams(location.search).has('book')||initial==='reader')openReaderPage({replace:true});
 else if(labels[initial])openTool(initial);
