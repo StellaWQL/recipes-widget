@@ -1,4 +1,4 @@
-/** Authenticated repository storage. GitHub credentials never enter this module. */
+/** Password login and authenticated repository storage. GitHub credentials stay on the server. */
 export class LibrarySyncError extends Error {
   constructor(message, code = 'SYNC_UNAVAILABLE', retryable = false) {
     super(message); this.name = 'LibrarySyncError'; this.code = code; this.retryable = retryable;
@@ -16,17 +16,45 @@ export function createRepositoryLibrary({ endpoint, fetch: requestFetch = global
   if (base.protocol !== 'https:' && !(base.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(base.hostname))) {
     throw new LibrarySyncError('书库同步地址需要使用 HTTPS。', 'INVALID_ENDPOINT');
   }
-  const storageKey = `raven.library.auth:${base.origin}${base.pathname}`;
-  let accessKey = '';
-  let verified = false;
-  try { accessKey = storage?.getItem(storageKey) || ''; } catch { /* Session storage is optional. */ }
+  const legacyKey = `raven.library.auth:${base.origin}${base.pathname}`;
+  const sessionKey = `raven.library.session:${base.origin}${base.pathname}`;
+  let accessKey = '', accessKind = '', expiresAt = 0, verified = false;
   let capability = { configured: false, enabled: false };
-  function remember(value) {
-    accessKey = value; verified = false;
-    try { value ? storage?.setItem(storageKey, value) : storage?.removeItem(storageKey); } catch {}
+  let probed = false;
+  const validSession = value => value && typeof value.token === 'string'
+    && /^[A-Za-z0-9_-]{43}$/.test(value.token)
+    && Number.isFinite(value.expiresAt) && value.expiresAt > Date.now()
+    && value.expiresAt <= Date.now() + 24 * 60 * 60 * 1000 + 60000;
+
+  function forget() {
+    accessKey = ''; accessKind = ''; expiresAt = 0; verified = false;
+    try { storage?.removeItem(sessionKey); storage?.removeItem(legacyKey); } catch {}
+  }
+  function remember(value, kind, until = 0) {
+    forget(); accessKey = value; accessKind = kind; expiresAt = until;
+    try {
+      if (kind === 'password') storage?.setItem(sessionKey, JSON.stringify({ token: value, expiresAt: until }));
+      else if (kind === 'bearer') storage?.setItem(legacyKey, value);
+    } catch { /* A session can work in memory when browser storage is unavailable. */ }
+  }
+  try {
+    let session = null;
+    try { session = JSON.parse(storage?.getItem(sessionKey) || 'null'); } catch {}
+    if (validSession(session)) {
+      accessKey = session.token; accessKind = 'password'; expiresAt = session.expiresAt;
+      storage?.removeItem(legacyKey);
+    } else {
+      storage?.removeItem(sessionKey);
+      accessKey = storage?.getItem(legacyKey) || '';
+      if (accessKey) accessKind = 'bearer';
+    }
+  } catch { /* Browser storage is optional. */ }
+  function hasCredentials() {
+    if (accessKind === 'password' && expiresAt <= Date.now()) forget();
+    return !!accessKey;
   }
   async function request(path, { auth = true, bytes = false, deadline = timeout, ...options } = {}) {
-    if (auth && !accessKey) throw new LibrarySyncError('请先盖上书库钥印。', 'AUTH_REQUIRED');
+    if (auth && !hasCredentials()) throw new LibrarySyncError('请先输入入藏密码。', 'AUTH_REQUIRED');
     const controller = new AbortController();
     const abort = () => controller.abort();
     signal?.addEventListener('abort', abort, { once: true });
@@ -41,24 +69,29 @@ export function createRepositoryLibrary({ endpoint, fetch: requestFetch = global
       if (!response.ok) {
         let body;
         try { body = await response.json(); } catch {}
-        const code = body?.error?.code || (response.status === 401 ? 'AUTH_REQUIRED' : response.status === 404 ? 'NOT_CONFIGURED' : 'SYNC_UNAVAILABLE');
-        if (code === 'AUTH_REQUIRED') remember('');
-        throw new LibrarySyncError(body?.error?.message || (code === 'NOT_CONFIGURED' ? '书库服务尚未接入，书已保留在本机。' : '书库暂时无法同步，书已保留在本机。'), code, body?.error?.retryable ?? response.status >= 500);
+        const code = body?.error?.code || (response.status === 401 ? 'AUTH_REQUIRED' : response.status === 404 ? 'API_NOT_FOUND' : 'SYNC_UNAVAILABLE');
+        if (auth && code === 'AUTH_REQUIRED') forget();
+        const message = body?.error?.message || (code === 'API_NOT_FOUND'
+          ? '没有找到书库服务，书已保留在本机。'
+          : code === 'NOT_CONFIGURED' ? '书库服务尚未配置完整，书已保留在本机。'
+            : '书库暂时无法同步，书已保留在本机。');
+        throw new LibrarySyncError(message, code, body?.error?.retryable ?? response.status >= 500);
       }
       if (bytes) return await response.blob();
       try { return await response.json(); }
-      catch { throw new LibrarySyncError('书库服务尚未接入，书已保留在本机。', 'NOT_CONFIGURED'); }
+      catch { throw new LibrarySyncError('书库地址返回了网页，尚未接到上传服务。', 'SERVICE_NOT_JSON'); }
     } catch (error) {
       if (error instanceof LibrarySyncError) throw error;
       if (signal?.aborted) throw error;
-      throw new LibrarySyncError('未能连上书库，书已保留在本机，稍后可以继续入藏。', 'NETWORK_ERROR', true);
+      const timedOut = controller.signal.aborted;
+      throw new LibrarySyncError(timedOut ? '连接书库超时，书已保留在本机。' : '未能连上书库，书已保留在本机，稍后可以继续入藏。',
+        timedOut ? 'NETWORK_TIMEOUT' : 'NETWORK_ERROR', true);
     } finally { clearTimeout(timer); signal?.removeEventListener('abort', abort); }
   }
   function entry(book) {
     if (!book || !/^[a-f0-9]{64}$/i.test(book.id || '') || !/\.epub$/i.test(book.filename || '') || !/^[a-f0-9]{40,64}$/i.test(book.sha || '')) {
       throw new LibrarySyncError('书库返回的藏书信息不完整。', 'INVALID_RESPONSE');
     }
-    // Construct the URL ourselves; a server response can never redirect our bearer to another origin.
     return { key: `repo:${book.id}`, repositoryId: book.id, kind: 'repository',
       filename: String(book.filename), title: String(book.title || book.filename.replace(/\.epub$/i, '')),
       author: String(book.author || ''), size: Number(book.size) || 0, sha: book.sha,
@@ -67,38 +100,68 @@ export function createRepositoryLibrary({ endpoint, fetch: requestFetch = global
   async function listBooks() {
     const result = await request('books');
     if (!Array.isArray(result.books)) throw new LibrarySyncError('书库返回的书目无法读取。', 'INVALID_RESPONSE');
-    const books = result.books.map(entry);
-    verified = true;
-    return books;
+    const books = result.books.map(entry); verified = true; return books;
+  }
+  async function probe() {
+    probed = true;
+    try {
+      const value = await request('status', { auth: false, deadline: 6000 });
+      if (!value || typeof value.configured !== 'boolean' || typeof value.enabled !== 'boolean'
+          || !['password', 'bearer'].includes(value.authentication)) {
+        throw new LibrarySyncError('书库服务返回的状态无法识别，请检查服务版本。', 'INVALID_SERVICE_RESPONSE');
+      }
+      capability = value;
+      if (accessKey && accessKind !== capability.authentication) forget();
+    } catch (error) {
+      capability = { enabled: false, configured: false, message: error.message, code: error.code };
+    }
+    return { ...capability };
   }
   return {
-    get authenticated() { return !!accessKey && verified; },
-    get hasCredentials() { return !!accessKey; },
+    get authenticated() { return hasCredentials() && verified; },
+    get hasCredentials() { return hasCredentials(); },
     get configured() { return capability.configured === true && capability.enabled === true; },
+    get authentication() { return capability.authentication || 'password'; },
     get maxBytes() { return capability.maxBytes || 25 * 1024 * 1024; },
-    async probe() {
-      try {
-        const value = await request('status', { auth: false, deadline: 6000 });
-        capability = value && typeof value.configured === 'boolean' ? value : { enabled: false, configured: false };
-      } catch (error) {
-        capability = { enabled: false, configured: false, message: error.message, code: error.code };
-      }
-      return { ...capability };
-    },
+    probe,
     async connect(value) {
-      const candidate = String(value || '').trim();
-      if (/^(?:gh[pousr]_|github_pat_)/i.test(candidate)) throw new LibrarySyncError('这里需要书库服务的钥印，请不要填写 GitHub 令牌。', 'WRONG_CREDENTIAL_TYPE');
-      if (!candidate) throw new LibrarySyncError('请填写书库钥印。', 'AUTH_REQUIRED');
-      const previousKey = accessKey, previousVerified = verified;
-      remember(candidate);
-      try { return await listBooks(); }
-      catch (error) {
-        remember(previousKey);
-        verified = previousVerified;
+      const raw = String(value ?? '');
+      if (/^(?:gh[pousr]_|github_pat_)/i.test(raw.trim())) {
+        throw new LibrarySyncError('这里填写入藏密码，请不要填写 GitHub 令牌。', 'WRONG_CREDENTIAL_TYPE');
+      }
+      if (!raw) throw new LibrarySyncError('请填写入藏密码。', 'AUTH_REQUIRED');
+      if (!probed || !this.configured) await probe();
+      if (!this.configured) throw new LibrarySyncError(capability.message || '书库服务尚未配置完整，书已保留在本机。', capability.code || 'NOT_CONFIGURED');
+      const previous = { token: accessKey, kind: accessKind, expiresAt, verified };
+      try {
+        if (capability.authentication === 'password') {
+          const result = await request('session', { auth: false, method: 'POST',
+            headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: raw }) });
+          if (result?.authenticated !== true || !validSession(result)) {
+            throw new LibrarySyncError('尚未收到有效的登录确认，请重新输入密码。', 'INVALID_LOGIN_RESPONSE');
+          }
+          remember(result.token, 'password', result.expiresAt);
+        } else {
+          // Compatibility only with an explicitly advertised legacy bearer service.
+          const candidate = raw.trim();
+          if (!candidate) throw new LibrarySyncError('请填写书库钥印。', 'AUTH_REQUIRED');
+          remember(candidate, 'bearer');
+        }
+        return await listBooks();
+      } catch (error) {
+        forget();
+        if (error.code !== 'AUTH_REQUIRED' && previous.token && (previous.kind !== 'password' || previous.expiresAt > Date.now())) {
+          remember(previous.token, previous.kind, previous.expiresAt); verified = previous.verified;
+        }
         throw error;
       }
     },
-    disconnect() { remember(''); },
+    async disconnect() {
+      try {
+        if (hasCredentials() && accessKind === 'password') await request('session', { method: 'DELETE' });
+      } catch { /* Local sign-out must still complete when the service is offline. */ }
+      finally { forget(); }
+    },
     listBooks,
     async upload(blob, filename) {
       if (!(blob instanceof Blob)) throw new LibrarySyncError('本机的书籍文件暂时无法读取。', 'LOCAL_FILE_MISSING');

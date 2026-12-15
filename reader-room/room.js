@@ -1,6 +1,6 @@
-import { config } from './config.js?v=import4_2';
+import { config } from './config.js?v=password1_20261215';
 import { loadCatalog, resolveCover, revokeCover } from './catalog.js';
-import { createRepositoryLibrary } from './library-sync.js?v=import4_2';
+import { createRepositoryLibrary } from './library-sync.js?v=password1_20261215';
 import { createBookEngine } from './epub-engine.js?v=import4';
 import { inspectEpubImport, epubFromDirectoryEntry } from './epub-import.js?v=import4fix1';
 import { mountObjectMotion, READER_OBJECTS, LIBRARY_OBJECTS, IMPORT_OBJECTS } from './object-motion.js?v=import4_2';
@@ -308,7 +308,7 @@ async function localOrRepositoryFile(entry) {
   let blob = files.get(entry.key) || await storedFile(entry.key);
   if (!blob && entry.localKey) blob = files.get(entry.localKey) || await storedFile(entry.localKey);
   if (!blob && entry.kind === 'repository') {
-    if (!repository?.authenticated) throw new Error('请到收书函盖上书库钥印，再打开这本书。');
+    if (!repository?.authenticated) throw new Error('请到收书函输入入藏密码，再打开这本书。');
     blob = await repository.content(entry.repositoryId);
     if (blob) { files.set(entry.key, blob); await storedFile(entry.key, blob); }
   }
@@ -523,7 +523,7 @@ async function restoreRoute() {
     if (repository?.authenticated) await refreshRepository();
     const entry = allBooks().find(item => item.repositoryId === query.get('repo'));
     if (entry) await openEntry(entry, { route: false });
-    else { showImport({ route: false }); importMessage('请先连接书库', '盖上书库钥印后，这本书会回到书架上'); }
+    else { showImport({ route: false }); importMessage('请先连接书库', '输入入藏密码后，可以取阅这本书'); }
   } else if (query.get('local')) {
     const entry = state.imported.find(item => item.key === query.get('local') || item.localKey === query.get('local'));
     if (entry) await openEntry(entry, { route: false });
@@ -541,17 +541,23 @@ function updateSyncInk() {
   const pending = pendingImports().length;
   const configured = repository?.configured;
   const connected = configured && repository.authenticated;
+  const passwordMode = repository?.authentication !== 'bearer';
   els.syncForm.hidden = !configured || !!repository?.authenticated;
+  els.syncForm.querySelector('label').textContent = passwordMode ? '入藏密码' : '书库钥印';
+  els.syncForm.querySelector('button').textContent = passwordMode ? '解锁入藏' : '盖印入藏';
   $('[data-action="sync-retry"]').hidden = !pending || (!!configured && !repository.authenticated);
   $('[data-action="read-import"]').hidden = !lastImportedKey;
+  const logout = $('[data-action="sync-logout"]');
+  if (logout) { logout.hidden = !connected; logout.disabled = !!syncQueue; }
   if (syncQueue && connected) els.syncMessage.textContent = '正在把待入藏的书逐册存入仓库…';
   else if (lastSyncError) els.syncMessage.textContent = lastSyncError;
   else if (!configured) els.syncMessage.textContent = pending
     ? `${pending} 本书暂存本机，书库服务尚未接入。` : '书库服务尚未接入，放入的书会先保留在本机。';
   else if (!connected) els.syncMessage.textContent = pending
-    ? `${pending} 本书等待入藏。盖上钥印后便会同步。` : '盖上书库钥印，在其他设备也能取阅藏书。';
+    ? `${pending} 本书等待入藏。${passwordMode ? '输入密码' : '盖上钥印'}后便会同步。`
+    : passwordMode ? '输入入藏密码，把新书收进书库。' : '盖上书库钥印，在其他设备也能取阅藏书。';
   else if (pending) els.syncMessage.textContent = `${pending} 本书等待继续入藏，本机文件已经保留。`;
-  else els.syncMessage.textContent = '书库已连接，新书会保存到仓库。';
+  else els.syncMessage.textContent = passwordMode ? '本次入藏已解锁，可以放入新书。' : '书库已连接，新书会保存到仓库。';
 }
 function acceptRepositoryBooks(entries) {
   rememberShelfPosition();
@@ -587,11 +593,11 @@ async function prepareRepository({ refresh = false } = {}) {
   if (!repository) { updateSyncInk(); return; }
   if (syncProbe) return syncProbe;
   syncProbe = (async () => {
-    await repository.probe();
+    const capability = await repository.probe();
     if (repository.configured) {
       lastSyncError = '';
       if (repository.hasCredentials) await refreshRepository({ force: refresh });
-    }
+    } else lastSyncError = capability.message || '书库服务尚未配置完整，书已保留在本机。';
     updateSyncInk();
   })().finally(() => { syncProbe = null; });
   return syncProbe;
@@ -648,7 +654,7 @@ async function flushSyncQueue({ retry = false } = {}) {
         lastSyncError = error.message;
         persist();
         // Do not repeatedly send an unauthorized/offline queue. The next online or user retry resumes it.
-        if (['AUTH_REQUIRED', 'NOT_CONFIGURED', 'NETWORK_ERROR', 'GITHUB_UNAVAILABLE', 'GITHUB_RATE_LIMIT'].includes(error.code)) break;
+        if (['AUTH_REQUIRED', 'NOT_CONFIGURED', 'API_NOT_FOUND', 'SERVICE_NOT_JSON', 'NETWORK_ERROR', 'NETWORK_TIMEOUT', 'GITHUB_UNAVAILABLE', 'GITHUB_RATE_LIMIT'].includes(error.code)) break;
       }
     }
     await refreshRepository({ force: true });
@@ -714,12 +720,14 @@ els.syncForm.addEventListener('submit', async event => {
   event.preventDefault();
   if (!repository) return;
   const button = els.syncForm.querySelector('button');
+  const password = els.syncKey.value;
+  els.syncKey.value = '';
   button.disabled = true;
   try {
-    await repository.probe();
-    if (!repository.configured) throw new Error('书库服务尚未接入，书已保留在本机。');
-    acceptRepositoryBooks(await repository.connect(els.syncKey.value));
-    els.syncKey.value = ''; lastSyncError = ''; updateSyncInk();
+    const capability = await repository.probe();
+    if (!repository.configured) throw new Error(capability.message || '书库服务尚未配置完整，书已保留在本机。');
+    acceptRepositoryBooks(await repository.connect(password));
+    lastSyncError = ''; updateSyncInk();
     await flushSyncQueue({ retry: true });
     const query = new URLSearchParams(location.search);
     if (query.get('repo')) {
@@ -727,7 +735,7 @@ els.syncForm.addEventListener('submit', async event => {
       if (found) await openEntry(found);
     }
   } catch (error) { lastSyncError = error.message; }
-  finally { button.disabled = false; updateSyncInk(); }
+  finally { els.syncKey.value = ''; button.disabled = false; updateSyncInk(); }
 }, { signal: life.signal });
 window.addEventListener('online', () => {
   void prepareRepository({ refresh: true }).then(() => flushSyncQueue());
@@ -750,6 +758,12 @@ document.addEventListener('click', event => {
     case 'close-dialog': closeDialogs(); break;
     case 'import': if (!importBusy && view === 'import') els.importFile.click(); break;
     case 'sync-retry': void prepareRepository({ refresh: true }).then(() => flushSyncQueue({ retry: true })); break;
+    case 'sync-logout':
+      if (!syncQueue && repository) {
+        button.disabled = true;
+        void repository.disconnect().finally(() => { lastSyncError = ''; button.disabled = false; updateSyncInk(); });
+      }
+      break;
     case 'read-import': {
       const entry = state.imported.find(item => item.key === lastImportedKey || item.localKey === lastImportedKey);
       if (entry) void openEntry(entry); break;

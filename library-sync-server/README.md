@@ -1,3 +1,7 @@
+# 入藏密码更新
+
+本目录已加入密码登录。请先阅读 `PASSWORD_README.md`，使用 `node set-password.mjs` 设置密码，再启动服务。配置 `LIBRARY_PASSWORD_HASH` 后，旧 `LIBRARY_UPLOAD_KEY` 不再有效。下面保留的旧钥印部署说明只适用于尚未设置密码的兼容模式。
+
 # 藏书仓库同步服务
 
 这个目录为静态纸剧场网站补上 EPUB 上传服务。书籍通过 GitHub API 写入指定仓库，其他设备再从同一仓库读取。浏览器中的 IndexedDB 仍可保留本地副本，但它不再是跨设备藏书的唯一存储。

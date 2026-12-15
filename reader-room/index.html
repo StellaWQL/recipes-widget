@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="./room.css?v=reader4_3">
   <script src="./vendor/jszip.min.js" defer></script>
   <script src="./vendor/epub.min.js" defer></script>
-  <script src="./room.js?v=reader4_2" type="module"></script>
+  <script src="./room.js?v=password1_20261215" type="module"></script>
 </head>
 <body class="room">
   <main class="room-app">
@@ -49,13 +49,14 @@
         <section class="import-sync" aria-label="书库保存">
           <p id="sync-message" class="sync-message" role="status" aria-live="polite"></p>
           <form id="sync-connect" class="sync-connect" hidden>
-            <label for="sync-key">书库钥印</label>
-            <input id="sync-key" type="password" autocomplete="off" aria-describedby="sync-message" spellcheck="false">
-            <button type="submit">盖印入藏</button>
+            <label for="sync-key">入藏密码</label>
+            <input id="sync-key" name="library-password" type="password" autocomplete="current-password" aria-describedby="sync-message" spellcheck="false" autocapitalize="off">
+            <button type="submit">解锁入藏</button>
           </form>
           <div class="sync-actions">
             <button type="button" data-action="sync-retry" hidden>继续入藏</button>
             <button type="button" data-action="read-import" hidden>先读这本</button>
+            <button type="button" data-action="sync-logout" hidden>结束入藏</button>
           </div>
         </section>
       </div>
